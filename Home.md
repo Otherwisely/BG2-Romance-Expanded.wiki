@@ -5,6 +5,7 @@ Welcome to the BG2-Romance-Expanded wiki! For details regarding specific compone
 * Jaheira romance
 * Aerie romance
 * Hexxat romance
+* SOD content
 
 ## Crossmod Support
 **_Pending_**
