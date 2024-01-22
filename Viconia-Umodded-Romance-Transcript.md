@@ -1,6 +1,6 @@
 This is a full transcript/walkthrough of Viconia's unmodded romance. The development of this is due in large part to the work that Extremist and Slappy did in their BG2 romance walkthrough many years ago. Thank you!
 
-# Shadows of Amn
+# Lovetalks
 ## LT1
 **VICONIA:** So... what draws you to this part of Faerûn? Amn? Athkatla? I seem to recall you mentioning something about a mission or some bother. <kbd>VICONI67</kbd>
 <details><summary>I have to rescue Imoen. She's been my companion since I was young.</summary>
@@ -33,3 +33,8 @@ This is a full transcript/walkthrough of Viconia's unmodded romance. The develop
 ## LT3
 ## LT5
 ## LT7
+
+# Events
+# Banters
+# Romance Conflicts
+# Misc
