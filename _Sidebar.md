@@ -1,5 +1,6 @@
 # Directory
 * [[Aerie]]
-* [[Jaheira]]
-* [[Viconia]]
 * [[Hexxat]]
+* [[Jaheira]]
+* [[Phaere]]
+* [[Viconia]]
