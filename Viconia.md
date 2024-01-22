@@ -3,7 +3,9 @@ Viconia Romance Expanded is a mod that fleshes out some of Viconia's romance dia
 
 This mod is a careful rewrite of Viconia’s romance in Shadows of Amn*, allowing for an alternate and unique romance path for a female CHARNAME. Learn how drow society treats same-sex relationships, navigate new relationship obstacles, and fall in love all over again. 
 
-_*F/F romances for Throne of Bhaal and Siege of Dragonspear coming soon!_
+_*F/F romance for Throne of Bhaal coming soon!_
+
+<p align=center> [[Umodded Romance Transcript]] • [[Modded Romance Transcript]] • [[Comprehensive List of Changes]]
 
 ## Additional Features
 * F/F Romance that does not require sexual acts, making it ace-friendly.
