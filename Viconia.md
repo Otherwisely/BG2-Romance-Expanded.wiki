@@ -5,7 +5,7 @@ This mod is a careful rewrite of Viconia’s romance in Shadows of Amn*, allowin
 
 _*F/F romance for Throne of Bhaal coming soon!_
 
-<p align=center> [[Umodded Romance Transcript]] • [[Modded Romance Transcript]] • [[Comprehensive List of Changes]]
+<p align=center> <a href=https://github.com/Otherwisely/BG2-Romance-Expanded/wiki/Viconia-Umodded-Romance-Transcript>Unmodded Romance Transcript</a> • [[Modded Romance Transcript]] • [[Comprehensive List of Changes]]
 
 ## Additional Features
 * F/F Romance that does not require sexual acts, making it ace-friendly.
