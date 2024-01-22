@@ -5,7 +5,7 @@ This mod is a careful rewrite of Viconia’s romance in Shadows of Amn*, allowin
 
 _*F/F romances for Throne of Bhaal and Siege of Dragonspear coming soon!_
 
-## Additional feature
+## Additional Features
 * F/F Romance that does not require sexual acts, making it ace-friendly.
 * New romance conflicts and interjections for Anomen, Rasaad, and Hexxat.
 * Romance conflicts were written or modified to support same-sex romances with Anomen, Rasaad, Jaheira, and Aerie.
