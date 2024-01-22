@@ -22,10 +22,10 @@ _*F/F romances for Throne of Bhaal and Siege of Dragonspear coming soon!_
 
 ## FAQ
 **Q: Why write a bisexual romance for Viconia?**
-**A:** It’s not just men who were intrigued by Viconia—women were too. While it’s possible to remove the gender restrictions on her romance via console or mods, the romance itself focuses heavily on drow gender politics. With this in mind, there was a lot of potential to explore drow gender relations through a queer lens. It was important to me to keep Viconia in character and carefully consider how she might approach a same-sex relationship. 
+<br>**A:** It’s not just men who were intrigued by Viconia—women were too. While it’s possible to remove the gender restrictions on her romance via console or mods, the romance itself focuses heavily on drow gender politics. With this in mind, there was a lot of potential to explore drow gender relations through a queer lens. It was important to me to keep Viconia in character and carefully consider how she might approach a same-sex relationship. 
 
 **Q: What changes did you make for a F/F romance with Viconia?**
-**A:** Generally speaking, Viconia is a bit more respectful of a female CHARNAME. Viconia is less eager to snap at her and when she does resort to insults, they are more tempered. That does not mean there is no conflict between the two—a turbulent relationship is a key component of the Viconia romance—but it does play out a bit differently. Primarily, the main conflict in the romance is not about Viconia ‘submitting’ to a male, but rather perceiving a female CHARNAME as a potential rival and threat.
+<br>**A:** Generally speaking, Viconia is a bit more respectful of a female CHARNAME. Viconia is less eager to snap at her and when she does resort to insults, they are more tempered. That does not mean there is no conflict between the two—a turbulent relationship is a key component of the Viconia romance—but it does play out a bit differently. Primarily, the main conflict in the romance is not about Viconia ‘submitting’ to a male, but rather perceiving a female CHARNAME as a potential rival and threat.
 
 Changes were also made to some of CHARNAME’s dialogues. The more dismissive and condescending dialogues have been rewritten to feel more natural between two women. A female CHARNAME can also extend solidarity and understanding to Viconia when the topic of abuse comes up.
 
@@ -38,7 +38,7 @@ Additionally, her dialogues will touch on different topics than what a male CHAR
 _* Participation in bondage is optional_
 
 # Credits
-* **Otherwisely** — writing and coding
-* **Kiiratam** — beta reading, feedback/suggestions, support; special thanks for suggestions regarding the expansions of LT7, LT13, LT55, and LT59.
+**Otherwisely** — writing and coding
+<br>**Kiiratam** — beta reading, feedback/suggestions, support; special thanks for suggestions regarding the expansions of LT7, LT13, LT55, and LT59.
 
 **Programs used in creation:** WeiDu, Near Infinity, IESDP, Notepad++, [Larenil’s drow dictionary](https://tuelean.redbrick.dcu.ie/Junk/Drow-Dictionary.pdf)
