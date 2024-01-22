@@ -8,7 +8,7 @@ _*F/F romances for Throne of Bhaal and Siege of Dragonspear coming soon!_
 ## Additional Features
 * F/F Romance that does not require sexual acts, making it ace-friendly.
 * New romance conflicts and interjections for Anomen, Rasaad, and Hexxat.
-* Romance conflicts were written or modified to support same-sex romances with Anomen, Rasaad, Jaheira, and Aerie.
+* Existing romance conflicts were written or modified to support same-sex romances with Anomen, Rasaad, Jaheira, and Aerie.
 * Improved and expanded dialogue for both genders.
 ** LT7: Viconia’s compliment is reflective of CHARNAME’s stats.
 ** LT13: The events of SOD are acknowledged. The player may also have a more personalized discussion of how Viconia views CHARNAME’s race. Relatedly, LT31 has Viconia say she "likely" worshipped Lolth longer than CHARNAME has been alive in order to account for longer-lived races.
