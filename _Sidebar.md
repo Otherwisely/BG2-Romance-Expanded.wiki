@@ -1,4 +1,5 @@
 # Directory
+**[[Home]]**
 * [[Aerie]]
 * [[Hexxat]]
 * [[Jaheira]]
