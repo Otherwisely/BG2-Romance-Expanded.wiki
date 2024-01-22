@@ -4,8 +4,10 @@ Welcome to the BG2-Romance-Expanded wiki! For details regarding specific compone
 * Complete Viconia's TOB romance
 * Jaheira romance
 * Aerie romance
-* Hexxat romance
+* Hexxat romance*
 * SOD content
+
+_* The expansion to Hexxat's romance will <ins>not</ins> include a romance for male CHARNAMEs._
 
 ## Crossmod Support
 **_Pending_**
