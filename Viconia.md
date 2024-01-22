@@ -10,14 +10,14 @@ _*F/F romances for Throne of Bhaal and Siege of Dragonspear coming soon!_
 * New romance conflicts and interjections for Anomen, Rasaad, and Hexxat.
 * Existing romance conflicts were written or modified to support same-sex romances with Anomen, Rasaad, Jaheira, and Aerie.
 * Improved and expanded dialogue for both genders.
-** LT7: Viconia’s compliment is reflective of CHARNAME’s stats.
-** LT13: The events of SOD are acknowledged. The player may also have a more personalized discussion of how Viconia views CHARNAME’s race. Relatedly, LT31 has Viconia say she "likely" worshipped Lolth longer than CHARNAME has been alive in order to account for longer-lived races.
-** LT33: The dialogue option stating that Viconia mentioned her brother will only appear if she actually mentioned her brother.
-** LT37: Dialogue referencing Viconia's story about the baby will change to reflect if she actually told the story.
-** LT55: CHARNAME can share more specific coming-of-age moments with Viconia. Imoen may interject if present.
-** LT57: Viconia’s dialogue will reflect the current state of the plot, including whether or not Imoen has been rescued and if Bodhi is still alive.
-** LT59: When discussing the future, the player can now bring up their stronghold (if any) and Viconia will react accordingly.
-** Romance support for all races (with a few special changes for a half-elf).
+* * LT7: Viconia’s compliment is reflective of CHARNAME’s stats.
+* * LT13: The events of SOD are acknowledged. The player may also have a more personalized discussion of how Viconia views CHARNAME’s race. Relatedly, LT31 has Viconia say she "likely" worshipped Lolth longer than CHARNAME has been alive in order to account for longer-lived races.
+* * LT33: The dialogue option stating that Viconia mentioned her brother will only appear if she actually mentioned her brother.
+* * LT37: Dialogue referencing Viconia's story about the baby will change to reflect if she actually told the story.
+* * LT55: CHARNAME can share more specific coming-of-age moments with Viconia. Imoen may interject if present.
+* * LT57: Viconia’s dialogue will reflect the current state of the plot, including whether or not Imoen has been rescued and if Bodhi is still alive.
+* * LT59: When discussing the future, the player can now bring up their stronghold (if any) and Viconia will react accordingly.
+* * Romance support for all races (with a few special changes for a half-elf).
 * A few minor grammar, spelling, and miscellaneous corrections.
 
 ## FAQ
