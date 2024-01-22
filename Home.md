@@ -12,3 +12,4 @@ Welcome to the BG2-Romance-Expanded wiki! For details regarding specific compone
 * Pai'Na
 * NPC Flirt Pack
 * Will of the Wisps (Shaman Stronghold)
+* Extended Banters
