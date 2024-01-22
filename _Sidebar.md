@@ -1,5 +1,4 @@
 # Directory
-* [[Readme]]
 * [[Aerie]]
 * [[Hexxat]]
 * [[Jaheira]]
