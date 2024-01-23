@@ -1,11 +1,11 @@
 # Overview
 Viconia Romance Expanded is a mod that fleshes out some of Viconia's romance dialogues and offers a same-sex romance for female CHARNAMEs. Ever since BG2 was released in 2001, players have been infatuated with Viconia and her turbulent romance. Unfortunately, her romance was restricted to male characters and heavily focused on drow gender politics, forever leaving her female fans dreaming of a more personalized romance… until now!
 
-This mod is a careful rewrite of Viconia’s romance in Shadows of Amn*, allowing for an alternate and unique romance path for a female CHARNAME. Learn how drow society treats same-sex relationships, navigate new relationship obstacles, and fall in love all over again. 
+This mod is a careful rewrite of Viconia’s romance in Shadows of Amn*, allowing for an alternate and unique romance path for a female CHARNAME. Learn how drow society treats same-sex relationships, navigate new relationship obstacles, and fall in love all over again. a-a
 
 _*F/F romance for Throne of Bhaal coming soon!_
 
-<p align=center> <a href=hhttps://github.com/Otherwisely/BG2-Romance-Expanded/wiki/Viconia-Romance-Transcript-(Unmodded-%E2%80%90-SOA)>Unmodded Romance Transcript</a> • [[Modded Romance Transcript]] • [[Comprehensive List of Changes]]
+<p align=center> <a href=https://github.com/Otherwisely/BG2-Romance-Expanded/wiki/Viconia-Romance-Transcript-(Unmodded-SOA)>Unmodded Romance Transcript</a> • [[Modded Romance Transcript]] • [[Comprehensive List of Changes]]
 
 ## Additional Features
 * F/F Romance that does not require sexual acts, making it ace-friendly.
