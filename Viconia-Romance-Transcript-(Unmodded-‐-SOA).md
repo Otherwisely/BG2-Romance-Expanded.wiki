@@ -28,9 +28,39 @@ This is a full transcript/walkthrough of Viconia's unmodded romance. The develop
 <b>VICONIA:</b> Do not patronize me, <code>CHARNAME</code>! I don't appreciate your brusque manner or where your eyes are gazing at the moment. <b>[end dialogue]</b></details></blockquote>
 </details>
 
-***
-
 ## LT3
+<b>VICONIA:</b> It's a strange time along this Sword Coast. The brink of war was averted, but the countryside remains hazardous to the citizenry. <kbd>[VICONI68]</kbd>
+
+<details><summary>War? What are you talking about, Viconia?</summary>
+<blockquote><b>VICONIA:</b> The war your half-brother nearly started. What do you think I was speaking of?
+<details><summary>Why bring it up? I killed Sarevok. His plans for war died with him. </summary>
+<blockquote><b>VICONIA:</b> Perhaps 'his' war died. That does not mean other conflicts won't arise. Perhaps I ramble on; if you wish I'll stop bothering you.
+
+<details><summary>No, no. Tell me, what have you been up to since all the trouble with Sarevok happened?</summary>
+<blockquote>VICONIA: I have been a lost soul. When your race is used as a bogeyman it is an uphill battle to even find a bag of dirt on a stable floor for the night.<br>
+VICONIA: Children throwing apples, merchants loosing the hounds, hunters with their arrows... and for what? Tales around a dinner table, a few guffaws at a watering hole?<br>
+VICONIA: It has been trying past endurance, <code>CHARNAME</code>. *sigh* 
+<details><summary>Well, how have you survived since we parted ways?</summary>
+<blockquote>VICONIA: I made the attempt to purchase land on the outskirts of Beregost. I dropped your good name whenever necessary to remain on steady footing locally.<br>
+VICONIA: I remained hooded at all times, and it was only a matter of time and materials before I would own my own homestead, away from prying eyes.<br>
+VICONIA: I was not looking to be a farmer, of course. I just... wanted a place of my own. Where I could find peace.<br>
+VICONIA: My neighbor was Roran Midfallow, a stout, sunburned farmer. We spoke often, and I allowed the male to bring me supplies that I needed but could not acquire.
+<details><summary>Go on, Viconia. Please.</summary>
+tbd</details>
+<details><summary>You don't need to continue your story... I think I can see where this is heading. Come, let us go. </summary>
+VICONIA: As you wish. [end dialogue]</details></blockquote>
+</blockquote>
+
+<blockquote></details>
+<details><summary>Stop bothering me, Viconia. You're right, you do ramble on.</summary>
+I see you are no different from these other surface-dwellers. I shall remember this insult, jaluk. [end dialogue; romance broken, stays in party]</details></blockquote></details>
+<details><summary>Don't talk of Sarevok like you know anything about it. Believe me, you haven't a clue... so remain quiet. </summary>
+<b>VICONIA:</b> I see you are no different from these other surface-dwellers. I shall remember this insult, jaluk. [end dialogue; romance broken, stays in party]</details>
+</blockquote></details> 
+<details><summary>I don't have time to hear you prattle on, Viconia... leave me be. </summary>
+<blockquote><b>VICONIA:</b> I see you are no different from these other surface-dwellers. I shall remember this insult, jaluk. [end dialogue; romance broken, stays in party]</details></blockquote>
+</details>
+
 ## LT5
 ## LT7
 
