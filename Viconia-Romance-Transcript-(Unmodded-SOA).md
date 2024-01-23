@@ -29,7 +29,7 @@ This is a full transcript/walkthrough of Viconia's unmodded romance. The develop
 </details>
 
 ## LT3
-<b>VICONIA:</b> It's a strange time along this Sword Coast. The brink of war was averted, but the countryside remains hazardous to the citizenry. <kbd>[VICONI68]</kbd>
+<b>VICONIA:</b> It's a strange time along this Sword Coast. The brink of war was averted, but the countryside remains hazardous to the citizenry. <kbd>VICONI68</kbd>
 
 <details><summary>War? What are you talking about, Viconia?</summary>
 <blockquote><b>VICONIA:</b> The war your half-brother nearly started. What do you think I was speaking of?
