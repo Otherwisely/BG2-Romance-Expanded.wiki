@@ -20,7 +20,7 @@ Use the dropdowns to navigate through dialogue options. Due to the converging an
 </details></blockquote></details> 
 <details><summary><b>I need to know who captured me, for what purpose, and what they have in mind for Imoen.</b></summary>
 <blockquote><b>VICONIA:</b> How are you going to hunt down these culprits who ambushed you? Vermin rarely leave scent or footstep.
-<details><summary>The Cowled Wizards arrested the man responsible for my imprisonment and will know where to find him.</summary>
+<details><summary><b>The Cowled Wizards arrested the man responsible for my imprisonment and will know where to find him.</b></summary>
 <b>VICONIA:</b> The cowled ones are not to be taken lightly. It's whispered how their power is boundless, and their allegiances are only with the powerful. <b>[end dialogue]</b></details>
 <details><summary><b>I'm not sure, Viconia... I have a couple of ideas where to start looking though, and I must make the effort.</b></summary>
 <b>VICONIA:</b> Indecisive? Hardly an attractive feature, <code>CHARNAME</code>; I suggest you scour the land and strike quickly into the heart of this man once you find him!<br>
@@ -83,40 +83,19 @@ Those men are sick and twisted, Viconia. Don't judge all by the actions of a few
 <b>VICONIA:</b> I see you are no different from these other surface-dwellers. I shall remember this insult, jaluk. <b>[end dialogue; romance broken, stays in party]</b></details></blockquote></details>
 
 ## LT5
-<b>VICONIA:</b> ROOT <kbd>AUDIO</kbd>
+<b>VICONIA:</b> I wish to... apologize for attempting to unburden myself upon you before. I was foolish to be so weak in Beregost, and worse yet to speak to you about it.<kbd>VICONI69</kbd>
 
-<details><summary><b>REPLY1</b></summary>
-<blockquote><b>VICONIA:</b> ANSWER1
-<details><summary><b>REPLY1A</b></summary>
-<blockquote><b>VICONIA:</b> ANSWER1A
-<details><summary><b>REPLY1AA</b></summary>
-<blockquote><b>VICONIA:</b> ANSWER1AA
-<details><summary><b>REPLY1AAA</b></summary>
-<blockquote><b>VICONIA:</b> ANSWER1AAA
-<details><summary><b>ANSWER1AAAA</b></summary>
-<blockquote><b>VICONIA:</b> ANSWER1AAAA
-<details><summary><b>REPLY1AAAAA <i>(or)</i> <br>
-REPLY1AAAAA2</b></summary>
-<blockquote><b>VICONIA:</b> ANSWER1AAAAA
-<details><summary><b>REPLY1AAAAAA</b></summary>
-<blockquote><b>VICONIA:</b> ANSWER1AAAAAA
-<details><summary><b>REPLY1AAAAAAA</b></summary>
-<b>VICONIA:</b> ANSWER1AAAAAAA <b>[end dialogue]</b></details>
+<details><summary><b>Well, I was barely listening, anyway, so don't worry about it.</b></summary>
+<b>VICONIA:</b> I shall do that, jaluk. And when I bash its skull in, you do not mind if I picture you in its porcine features, hm? <b>[end dialogue; romance broken, stays in party]</b></details>
 
-<details><summary><b>REPLY1AAAAAB</b></summary>
-<b>VICONIA:</b> ANSWER1AAAAAB <b>[end dialogue]</b></details></details>
-<details><summary><b>REPLY1AAAAB</b></summary>
-<b>VICONIA:</b> ANSWER1AAAAB <b>[end dialogue]</b></details></details></details>
-<details><summary><b>REPLY1AAAB</b></summary>
-<b>VICONIA:</b> ANSWER1AAAB <b>[end dialogue]</b></details></details>
-<details><summary><b>REPLY1AAB</b></summary>
-<b>VICONIA:</b> ANSWER1AAB <b>[end dialogue]</b></details></blockquote></details>
-<details><summary><b>REPLY1AB</b></summary>
-<b>VICONIA:</b> ANSWER1AB <b>[end dialogue]</b></details></details>
-<details><summary><b>REPLY1B</b></summary>
-<b>VICONIA:</b> ANSWER1B <b>[end dialogue]</b></details></blockquote></details>
-<details><summary><b>REPLY2</b></summary>
-<b>VICONIA:</b> ANSWER2 <b>[end dialogue; romance broken, stays in party]</b></details></blockquote></details>
+<details><summary><b>Talking is no weakness, Viconia. You went through a horrid experience.</b></summary>
+<blockquote><b>VICONIA:</b> I have had nothing but ill encounters with surfacers since I fled Beregost. Their constant spite burns within my soul. I spit upon them! Oloth plynn nina!<br>
+<b>VICONIA:</b> My entire existence has been thus since I fled the Underdark. Surfacers hate the drow without relent, and I erred in thinking otherwise even for a moment. 
+<details><summary><b>Not everyone hates the drow so completely, Viconia. I don't think you're so terrible.</b></summary>
+<b>VICONIA:</b> You would think me terrible enough, abbil, if you knew enough about me. I am drow... make no mistake about that. <b>[end dialogue]</b></details>
+<details><summary><b>Yes, you were rather foolish. You should be more careful. I've had to rescue you on more than one occasion.</b></summary>
+<b>VICONIA:</b> Well, do tell me when it becomes a bother, <code>CHARNAME</code>, and I shall be sure to let your human kin tear me to pieces at their first opportunity. <b>[end dialogue]</b></details>
+</blockquote></details>
 
 ## LT7
 <b>VICONIA:</b> ROOT <kbd>AUDIO</kbd>
