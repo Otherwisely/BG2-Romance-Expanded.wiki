@@ -9,8 +9,7 @@ Welcome to the BG2-Romance-Expanded wiki! For details regarding specific compone
 
 _* The expansion to Hexxat's romance will <ins>not</ins> include a romance for male CHARNAMEs._
 
-## Crossmod Support
-**_Pending_**
+## Crossmod Support - Viconia
 * Unfinished Business
 * Pai'Na
 * NPC Flirt Pack
