@@ -2,7 +2,7 @@ This is a full transcript/walkthrough of Viconia's unmodded romance. The develop
 
 Use the dropdowns to navigate through dialogue options. Due to the converging and diverging nature of BG2 dialogues, you may occasionally be directed particular sections within the dialogue. Audio files used in the dialogue are indicated with a <kbd>button</kbd>. Variable elements (such as CHARNAME's name) are indicated in <code>code</code>. Interjections from other characters are placed in boxes.
 
-Events • Banters • Romance • Conflicts • Misc
+<p align=center><b><a href=https://github.com/Otherwisely/BG2-Romance-Expanded/wiki/Viconia-Romance-Transcript-(Unmodded-SOA)#events>Events</a> • <a href=https://github.com/Otherwisely/BG2-Romance-Expanded/wiki/Viconia-Romance-Transcript-(Unmodded-SOA)#banters>Banters</a> • <a href=https://github.com/Otherwisely/BG2-Romance-Expanded/wiki/Viconia-Romance-Transcript-(Unmodded-SOA)#romance-conflicts>Romance Conflicts</a> • <a href=https://github.com/Otherwisely/BG2-Romance-Expanded/wiki/Viconia-Romance-Transcript-(Unmodded-SOA)#misc>Misc</a></b></p>
 
 # Lovetalks
 ## LT1
