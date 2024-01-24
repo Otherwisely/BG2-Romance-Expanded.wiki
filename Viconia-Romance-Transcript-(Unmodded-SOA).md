@@ -1,5 +1,7 @@
 This is a full transcript/walkthrough of Viconia's unmodded romance. The development of this is due in large part to the work that Extremist and Slappy did in their BG2 romance walkthrough many years ago. Thank you!
 
+Use the dropdowns to navigate through dialogue options. Due to the converging and diverging nature of BG2 dialogues, you may occasionally be directed particular sections within the dialogue. Audio files used in the dialogue are indicated with a <kbd>button</kbd>. Variable elements (such as CHARNAME's name) are indicated in <code>code</code>. Interjections from other characters are placed in boxes.
+
 # Lovetalks
 ## LT1
 **VICONIA:** So... what draws you to this part of Faerûn? Amn? Athkatla? I seem to recall you mentioning something about a mission or some bother. <kbd>VICONI67</kbd>
