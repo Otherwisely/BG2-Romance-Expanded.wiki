@@ -84,10 +84,8 @@ Those men are sick and twisted, Viconia. Don't judge all by the actions of a few
 
 ## LT5
 <b>VICONIA:</b> I wish to... apologize for attempting to unburden myself upon you before. I was foolish to be so weak in Beregost, and worse yet to speak to you about it. <kbd>VICONI69</kbd>
-
 <details><summary><b>Well, I was barely listening, anyway, so don't worry about it. Let's just concentrate on killing the next orc we see.</b></summary>
 <b>VICONIA:</b> I shall do that, jaluk. And when I bash its skull in, you do not mind if I picture you in its porcine features, hm? <b>[end dialogue; romance broken, stays in party]</b></details>
-
 <details><summary><b>Talking is no weakness, Viconia. You went through a horrid experience.</b></summary>
 <blockquote><b>VICONIA:</b> I have had nothing but ill encounters with surfacers since I fled Beregost. Their constant spite burns within my soul. I spit upon them! Oloth plynn nina!<br>
 <b>VICONIA:</b> My entire existence has been thus since I fled the Underdark. Surfacers hate the drow without relent, and I erred in thinking otherwise even for a moment. 
@@ -99,29 +97,54 @@ Those men are sick and twisted, Viconia. Don't judge all by the actions of a few
 
 ## LT7
 <b>VICONIA:</b> I have been watching you for a time as we travel. You have a pleasing look about you, I think. The sort of musculature that does make a woman swoon with desire. <kbd>VICONI70</kbd>
-
 <details><summary><b>Truly? You find me desirable, do you?</b></summary>
 <blockquote><b>VICONIA:</b> Perhaps. And what do you think of Viconia, hmm? Does her ebony glow spur lustful thoughts? Does her sharp beauty give you singular twinges of desire?
-
 <details><summary><b>I think you are the most exotic creature I have ever laid my eyes upon.</b></summary>
 <blockquote><b>VICONIA:</b> That is good to know. Not that I would deign to lie with a dog such as you, lowly male. Now turn your eyes... my skin crawls from your attentions. <b>[end dialogue]</b></details>
-
 <details><summary><b>You know of your beauty well enough, Viconia. I'll not add to your description.</b></summary>
 <blockquote><b>VICONIA:</b> You are coy, yet you stare from the corner of your eyes. *chuckle* You are a salivating dog... but I'll be sure to offer a pleasing view for you now and then, hmm? <b>[end dialogue]</b></details>
-
 <details><summary><b>Your beauty is marred only by the ugliness with which you treat others around you, Viconia.</b></summary>
 <blockquote><b>VICONIA:</b> I treat others as they would treat me, had they the chance. And I know that you burn for me more than you say.<br>
 <b>VICONIA:</b> The attentions of a wide-eyed dog do little for me, however... so keep your eyes ahead of us. <b>[end dialogue]</b></details>
-
 <details><summary><b>No, it doesn't. You're not my type, truly.</b></summary>
-<blockquote><b>VICONIA:</b> And what type would that be, hmm? Your protests aside, I know where your passion lies, dog. It lies at my feet, and you shall lie there and beg soon enough. <b>[end dialogue]</b></details>
-
-</blockquote></details>
+<blockquote><b>VICONIA:</b> And what type would that be, hmm? Your protests aside, I know where your passion lies, dog. It lies at my feet, and you shall lie there and beg soon enough. <b>[end dialogue]</b></details></blockquote></details>
 <details><summary><b>I don't have time for such talk, Viconia. Keep your eyes to yourself.</b></summary>
 <b>VICONIA:</b> Oh, I see... <CHARNAME> does not like to be looked at, does he? *chuckle* Well, I shall have to gaze at you more often, then. Discomfort flatters you. <b>[end dialogue; romance broken, stays in party]</b></details></blockquote></details>
 
 ## LT9
-<b>VICONIA:</b> ROOT <kbd>AUDIO</kbd>
+<b>VICONIA:</b> I have been thinking, a little. I have been thinking of the time I have spent with rivvil... the humans... and I have found nothing redeeming or worthwhile in them. <kbd>VICONI71</kbd>
+
+<table><tr><td>
+<i>If Jaheira's romance is active:</i>
+
+<b>JAHEIRA:</b> Hmph. We are meant to find this a revelation, coming from you? It might surprise you to find that most would consider you without redeeming qualities either, drow. <kbd>JAHEIRI2</kbd>
+
+<b>VICONIA:</b> If I required commentary from you, mongrel, I would tug on your collar or blow a dog whistle to gain your attention. My words were for <code>CHARNAME</code> and <code>CHARNAME</code> alone. <kbd>VICONID1</kbd>
+
+<b>JAHEIRA:</b> Yet you speak them loudly enough for everyone to hear. Perhaps a little longer attached to that stake might have improved your outlook. 
+
+<b>VICONIA:</b> It was plenty to reduce my already poor view of rivvin, half-breed, which were my words to <code>CHARNAME</code>. Resume chewing cud and allow me to converse with him.
+
+► <b>I agree with Jaheira. I don't need to hear your commentary on humans when there's few enough qualities to redeem a drow.</b><br>
+<i>> Go to option 1 in main dialogue</i>
+
+► <b>You shouldn't judge all humans by the actions of a few, Viconia.</b><br>
+<i>> Go to option 2 in main dialogue</i>
+</td></tr></table>
+
+<table><tr><td>
+<i>If Aerie's romance is active and Jaheira's romance is not:</i>
+
+<b>AERIE:</b> And you probably wonder why they don't think much of you... or any drow, for that matter. <kbd>AERIED4</kbd>
+
+<b>VICONIA:</b> If I need to hear from our resident wingless pigeon, I will bang a drum. Otherwise, return to your pathetic cowering and let me speak. <kbd>VICONIC3</kbd>
+
+► <b>I agree with Aerie. I don't need to hear your commentary on humans when there's few enough qualities to redeem a drow.</b><br>
+<i>> Go to option 1 in main dialogue</i>
+
+► <b>You shouldn't judge all humans by the actions of a few, Viconia.</b><br>
+<i>> Go to option 2 in main dialogue</i>
+</td></tr></table>
 
 <details><summary><b>REPLY1</b></summary>
 <blockquote><b>VICONIA:</b> ANSWER1
