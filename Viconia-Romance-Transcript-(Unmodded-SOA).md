@@ -83,7 +83,7 @@ Those men are sick and twisted, Viconia. Don't judge all by the actions of a few
 <b>VICONIA:</b> I see you are no different from these other surface-dwellers. I shall remember this insult, jaluk. <b>[end dialogue; romance broken, stays in party]</b></details></blockquote></details>
 
 ## LT5
-<b>VICONIA:</b> I wish to... apologize for attempting to unburden myself upon you before. I was foolish to be so weak in Beregost, and worse yet to speak to you about it.<kbd>VICONI69</kbd>
+<b>VICONIA:</b> I wish to... apologize for attempting to unburden myself upon you before. I was foolish to be so weak in Beregost, and worse yet to speak to you about it. <kbd>VICONI69</kbd>
 
 <details><summary><b>Well, I was barely listening, anyway, so don't worry about it. Let's just concentrate on killing the next orc we see.</b></summary>
 <b>VICONIA:</b> I shall do that, jaluk. And when I bash its skull in, you do not mind if I picture you in its porcine features, hm? <b>[end dialogue; romance broken, stays in party]</b></details>
@@ -98,40 +98,27 @@ Those men are sick and twisted, Viconia. Don't judge all by the actions of a few
 </blockquote></details>
 
 ## LT7
-<b>VICONIA:</b> ROOT <kbd>AUDIO</kbd>
+<b>VICONIA:</b> I have been watching you for a time as we travel. You have a pleasing look about you, I think. The sort of musculature that does make a woman swoon with desire. <kbd>VICONI70</kbd>
 
-<details><summary><b>REPLY1</b></summary>
-<blockquote><b>VICONIA:</b> ANSWER1
-<details><summary><b>REPLY1A</b></summary>
-<blockquote><b>VICONIA:</b> ANSWER1A
-<details><summary><b>REPLY1AA</b></summary>
-<blockquote><b>VICONIA:</b> ANSWER1AA
-<details><summary><b>REPLY1AAA</b></summary>
-<blockquote><b>VICONIA:</b> ANSWER1AAA
-<details><summary><b>ANSWER1AAAA</b></summary>
-<blockquote><b>VICONIA:</b> ANSWER1AAAA
-<details><summary><b>REPLY1AAAAA <i>(or)</i> <br>
-REPLY1AAAAA2</b></summary>
-<blockquote><b>VICONIA:</b> ANSWER1AAAAA
-<details><summary><b>REPLY1AAAAAA</b></summary>
-<blockquote><b>VICONIA:</b> ANSWER1AAAAAA
-<details><summary><b>REPLY1AAAAAAA</b></summary>
-<b>VICONIA:</b> ANSWER1AAAAAAA <b>[end dialogue]</b></details>
+<details><summary><b>Truly? You find me desirable, do you?</b></summary>
+<blockquote><b>VICONIA:</b> Perhaps. And what do you think of Viconia, hmm? Does her ebony glow spur lustful thoughts? Does her sharp beauty give you singular twinges of desire?
 
-<details><summary><b>REPLY1AAAAAB</b></summary>
-<b>VICONIA:</b> ANSWER1AAAAAB <b>[end dialogue]</b></details></details>
-<details><summary><b>REPLY1AAAAB</b></summary>
-<b>VICONIA:</b> ANSWER1AAAAB <b>[end dialogue]</b></details></details></details>
-<details><summary><b>REPLY1AAAB</b></summary>
-<b>VICONIA:</b> ANSWER1AAAB <b>[end dialogue]</b></details></details>
-<details><summary><b>REPLY1AAB</b></summary>
-<b>VICONIA:</b> ANSWER1AAB <b>[end dialogue]</b></details></blockquote></details>
-<details><summary><b>REPLY1AB</b></summary>
-<b>VICONIA:</b> ANSWER1AB <b>[end dialogue]</b></details></details>
-<details><summary><b>REPLY1B</b></summary>
-<b>VICONIA:</b> ANSWER1B <b>[end dialogue]</b></details></blockquote></details>
-<details><summary><b>REPLY2</b></summary>
-<b>VICONIA:</b> ANSWER2 <b>[end dialogue; romance broken, stays in party]</b></details></blockquote></details>
+<details><summary><b>I think you are the most exotic creature I have ever laid my eyes upon.</b></summary>
+<blockquote><b>VICONIA:</b> That is good to know. Not that I would deign to lie with a dog such as you, lowly male. Now turn your eyes... my skin crawls from your attentions. <b>[end dialogue]</b></details>
+
+<details><summary><b>You know of your beauty well enough, Viconia. I'll not add to your description.</b></summary>
+<blockquote><b>VICONIA:</b> You are coy, yet you stare from the corner of your eyes. *chuckle* You are a salivating dog... but I'll be sure to offer a pleasing view for you now and then, hmm? <b>[end dialogue]</b></details>
+
+<details><summary><b>Your beauty is marred only by the ugliness with which you treat others around you, Viconia.</b></summary>
+<blockquote><b>VICONIA:</b> I treat others as they would treat me, had they the chance. And I know that you burn for me more than you say.<br>
+<b>VICONIA:</b> The attentions of a wide-eyed dog do little for me, however... so keep your eyes ahead of us. <b>[end dialogue]</b></details>
+
+<details><summary><b>No, it doesn't. You're not my type, truly.</b></summary>
+<blockquote><b>VICONIA:</b> And what type would that be, hmm? Your protests aside, I know where your passion lies, dog. It lies at my feet, and you shall lie there and beg soon enough. <b>[end dialogue]</b></details>
+
+</blockquote></details>
+<details><summary><b>I don't have time for such talk, Viconia. Keep your eyes to yourself.</b></summary>
+<b>VICONIA:</b> Oh, I see... <CHARNAME> does not like to be looked at, does he? *chuckle* Well, I shall have to gaze at you more often, then. Discomfort flatters you. <b>[end dialogue; romance broken, stays in party]</b></details></blockquote></details>
 
 ## LT9
 <b>VICONIA:</b> ROOT <kbd>AUDIO</kbd>
