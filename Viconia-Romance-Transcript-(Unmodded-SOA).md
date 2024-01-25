@@ -85,7 +85,7 @@ Those men are sick and twisted, Viconia. Don't judge all by the actions of a few
 ## LT5
 <b>VICONIA:</b> I wish to... apologize for attempting to unburden myself upon you before. I was foolish to be so weak in Beregost, and worse yet to speak to you about it.<kbd>VICONI69</kbd>
 
-<details><summary><b>Well, I was barely listening, anyway, so don't worry about it.</b></summary>
+<details><summary><b>Well, I was barely listening, anyway, so don't worry about it. Let's just concentrate on killing the next orc we see.</b></summary>
 <b>VICONIA:</b> I shall do that, jaluk. And when I bash its skull in, you do not mind if I picture you in its porcine features, hm? <b>[end dialogue; romance broken, stays in party]</b></details>
 
 <details><summary><b>Talking is no weakness, Viconia. You went through a horrid experience.</b></summary>
