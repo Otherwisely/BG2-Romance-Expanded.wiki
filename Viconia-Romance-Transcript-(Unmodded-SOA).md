@@ -5,6 +5,9 @@ Use the dropdowns to navigate through dialogue options. Due to the converging an
 <p align=center><b><a href=https://github.com/Otherwisely/BG2-Romance-Expanded/wiki/Viconia-Romance-Transcript-(Unmodded-SOA)#events>Events</a> • <a href=https://github.com/Otherwisely/BG2-Romance-Expanded/wiki/Viconia-Romance-Transcript-(Unmodded-SOA)#banters>Banters</a> • <a href=https://github.com/Otherwisely/BG2-Romance-Expanded/wiki/Viconia-Romance-Transcript-(Unmodded-SOA)#romance-conflicts>Romance Conflicts</a> • <a href=https://github.com/Otherwisely/BG2-Romance-Expanded/wiki/Viconia-Romance-Transcript-(Unmodded-SOA)#misc>Misc</a></b></p>
 
 # Lovetalks
+<p align=center><b>Directory</b><br>
+<a href=https://github.com/Otherwisely/BG2-Romance-Expanded/wiki/Viconia-Romance-Transcript-(Unmodded-SOA)#lt1>LT1</a> • <a href=https://github.com/Otherwisely/BG2-Romance-Expanded/wiki/Viconia-Romance-Transcript-(Unmodded-SOA)#lt1>LT3</a> • <a href=https://github.com/Otherwisely/BG2-Romance-Expanded/wiki/Viconia-Romance-Transcript-(Unmodded-SOA)#lt1>LT5</a> • <a href=https://github.com/Otherwisely/BG2-Romance-Expanded/wiki/Viconia-Romance-Transcript-(Unmodded-SOA)#lt7>LT7</a> • <a href=https://github.com/Otherwisely/BG2-Romance-Expanded/wiki/Viconia-Romance-Transcript-(Unmodded-SOA)#lt9>LT9</a> • <a href=https://github.com/Otherwisely/BG2-Romance-Expanded/wiki/Viconia-Romance-Transcript-(Unmodded-SOA)#lt11>LT11</a> • <a href=https://github.com/Otherwisely/BG2-Romance-Expanded/wiki/Viconia-Romance-Transcript-(Unmodded-SOA)#lt13>LT13</a> • <a href=https://github.com/Otherwisely/BG2-Romance-Expanded/wiki/Viconia-Romance-Transcript-(Unmodded-SOA)#lt15>LT15</a> • <a href=https://github.com/Otherwisely/BG2-Romance-Expanded/wiki/Viconia-Romance-Transcript-(Unmodded-SOA)#lt17>LT17</a> • LT19 • LT21 • LT23 • LT25 • LT27 • LT29 • LT31 • LT33 • LT35 • LT37 • LT39 • LT41 • LT43 • LT45 • LT47 • LT49 • LT51 • LT53 • LT55 • LT57 • LT59 • LT61 • LT63 • LT65 • LT67 • LT69 • LT71 • LT73 • LT75</p>
+
 ## LT1
 **VICONIA:** So... what draws you to this part of Faerûn? Amn? Athkatla? I seem to recall you mentioning something about a mission or some bother. <kbd>VICONI67</kbd>
 
@@ -84,6 +87,8 @@ Those men are sick and twisted, Viconia. Don't judge all by the actions of a few
 <details><summary><b>I don't have time to hear you prattle on, Viconia... leave me be.</b></summary>
 <b>VICONIA:</b> I see you are no different from these other surface-dwellers. I shall remember this insult, jaluk. <b>[end dialogue; romance broken, stays in party]</b></details></blockquote></details>
 
+<p align=right><a href=https://github.com/Otherwisely/BG2-Romance-Expanded/wiki/Viconia-Romance-Transcript-(Unmodded-SOA)#top>back to top</a></p>
+
 ## LT5
 <b>VICONIA:</b> I wish to... apologize for attempting to unburden myself upon you before. I was foolish to be so weak in Beregost, and worse yet to speak to you about it. <kbd>VICONI69</kbd>
 <details><summary><b>Well, I was barely listening, anyway, so don't worry about it. Let's just concentrate on killing the next orc we see.</b></summary>
@@ -96,6 +101,8 @@ Those men are sick and twisted, Viconia. Don't judge all by the actions of a few
 <details><summary><b>Yes, you were rather foolish. You should be more careful. I've had to rescue you on more than one occasion.</b></summary>
 <b>VICONIA:</b> Well, do tell me when it becomes a bother, <code>CHARNAME</code>, and I shall be sure to let your human kin tear me to pieces at their first opportunity. <b>[end dialogue]</b></details>
 </blockquote></details>
+
+<p align=right><a href=https://github.com/Otherwisely/BG2-Romance-Expanded/wiki/Viconia-Romance-Transcript-(Unmodded-SOA)#top>back to top</a></p>
 
 ## LT7
 <b>VICONIA:</b> I have been watching you for a time as we travel. You have a pleasing look about you, I think. The sort of musculature that does make a woman swoon with desire. <kbd>VICONI70</kbd>
@@ -112,6 +119,8 @@ Those men are sick and twisted, Viconia. Don't judge all by the actions of a few
 <blockquote><b>VICONIA:</b> And what type would that be, hmm? Your protests aside, I know where your passion lies, dog. It lies at my feet, and you shall lie there and beg soon enough. <b>[end dialogue]</b></details></blockquote></details>
 <details><summary><b>I don't have time for such talk, Viconia. Keep your eyes to yourself.</b></summary>
 <b>VICONIA:</b> Oh, I see... <CHARNAME> does not like to be looked at, does he? *chuckle* Well, I shall have to gaze at you more often, then. Discomfort flatters you. <b>[end dialogue; romance broken, stays in party]</b></details></blockquote></details>
+
+<p align=right><a href=https://github.com/Otherwisely/BG2-Romance-Expanded/wiki/Viconia-Romance-Transcript-(Unmodded-SOA)#top>back to top</a></p>
 
 ## LT9
 <b>VICONIA:</b> I have been thinking, a little. I have been thinking of the time I have spent with rivvil... the humans... and I have found nothing redeeming or worthwhile in them. <kbd>VICONI71</kbd>
@@ -181,6 +190,8 @@ REPLY1AAAAA2</b></summary>
 <details><summary><b>REPLY2</b></summary>
 <b>VICONIA:</b> ANSWER2 <b>[end dialogue; romance broken, stays in party]</b></details></blockquote></details>
 
+<p align=right><a href=https://github.com/Otherwisely/BG2-Romance-Expanded/wiki/Viconia-Romance-Transcript-(Unmodded-SOA)#top>back to top</a></p>
+
 ## LT11
 <b>VICONIA:</b> ROOT <kbd>AUDIO</kbd>
 
@@ -216,6 +227,8 @@ REPLY1AAAAA2</b></summary>
 <b>VICONIA:</b> ANSWER1B <b>[end dialogue]</b></details></blockquote></details>
 <details><summary><b>REPLY2</b></summary>
 <b>VICONIA:</b> ANSWER2 <b>[end dialogue; romance broken, stays in party]</b></details></blockquote></details>
+
+<p align=right><a href=https://github.com/Otherwisely/BG2-Romance-Expanded/wiki/Viconia-Romance-Transcript-(Unmodded-SOA)#top>back to top</a></p>
 
 ## LT13
 <b>VICONIA:</b> ROOT <kbd>AUDIO</kbd>
@@ -253,6 +266,8 @@ REPLY1AAAAA2</b></summary>
 <details><summary><b>REPLY2</b></summary>
 <b>VICONIA:</b> ANSWER2 <b>[end dialogue; romance broken, stays in party]</b></details></blockquote></details>
 
+<p align=right><a href=https://github.com/Otherwisely/BG2-Romance-Expanded/wiki/Viconia-Romance-Transcript-(Unmodded-SOA)#top>back to top</a></p>
+
 ## LT15
 <b>VICONIA:</b> ROOT <kbd>AUDIO</kbd>
 
@@ -289,6 +304,8 @@ REPLY1AAAAA2</b></summary>
 <details><summary><b>REPLY2</b></summary>
 <b>VICONIA:</b> ANSWER2 <b>[end dialogue; romance broken, stays in party]</b></details></blockquote></details>
 
+<p align=right><a href=https://github.com/Otherwisely/BG2-Romance-Expanded/wiki/Viconia-Romance-Transcript-(Unmodded-SOA)#top>back to top</a></p>
+
 ## LT17
 <b>VICONIA:</b> ROOT <kbd>AUDIO</kbd>
 
@@ -324,6 +341,8 @@ REPLY1AAAAA2</b></summary>
 <b>VICONIA:</b> ANSWER1B <b>[end dialogue]</b></details></blockquote></details>
 <details><summary><b>REPLY2</b></summary>
 <b>VICONIA:</b> ANSWER2 <b>[end dialogue; romance broken, stays in party]</b></details></blockquote></details>
+
+<p align=right><a href=https://github.com/Otherwisely/BG2-Romance-Expanded/wiki/Viconia-Romance-Transcript-(Unmodded-SOA)#top>back to top</a></p>
 
 # Events
 # Banters
