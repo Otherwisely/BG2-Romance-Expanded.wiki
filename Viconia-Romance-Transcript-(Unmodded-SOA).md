@@ -29,6 +29,8 @@ Use the dropdowns to navigate through dialogue options. Due to the converging an
 <b>VICONIA:</b> Do not patronize me, <code>CHARNAME</code>! I don't appreciate your brusque manner or where your eyes are gazing at the moment. <b>[end dialogue]</b></details></blockquote>
 </details>
 
+<p align=right><a href=https://github.com/Otherwisely/BG2-Romance-Expanded/wiki/Viconia-Romance-Transcript-(Unmodded-SOA)#top>back to top</a></p>
+
 ## LT3
 <b>VICONIA:</b> It's a strange time along this Sword Coast. The brink of war was averted, but the countryside remains hazardous to the citizenry. <kbd>VICONI68</kbd>
 
