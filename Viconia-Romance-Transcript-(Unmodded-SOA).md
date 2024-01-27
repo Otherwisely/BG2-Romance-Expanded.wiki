@@ -157,43 +157,24 @@ Those men are sick and twisted, Viconia. Don't judge all by the actions of a few
 <i>> Go to option 2 in main dialogue</i>
 </td></tr></table>
 
-<details><summary><b>REPLY1</b></summary>
-<blockquote><b>VICONIA:</b> ANSWER1
-<details><summary><b>REPLY1A</b></summary>
-<blockquote><b>VICONIA:</b> ANSWER1A
-<details><summary><b>REPLY1AA</b></summary>
-<blockquote><b>VICONIA:</b> ANSWER1AA
-<details><summary><b>REPLY1AAA</b></summary>
-<blockquote><b>VICONIA:</b> ANSWER1AAA
-<details><summary><b>ANSWER1AAAA</b></summary>
-<blockquote><b>VICONIA:</b> ANSWER1AAAA
-<details><summary><b>REPLY1AAAAA <i>(or)</i> <br>
-REPLY1AAAAA2</b></summary>
-<blockquote><b>VICONIA:</b> ANSWER1AAAAA
-<details><summary><b>REPLY1AAAAAA</b></summary>
-<blockquote><b>VICONIA:</b> ANSWER1AAAAAA
-<details><summary><b>REPLY1AAAAAAA</b></summary>
-<b>VICONIA:</b> ANSWER1AAAAAAA <b>[end dialogue]</b></details>
-
-<details><summary><b>REPLY1AAAAAB</b></summary>
-<b>VICONIA:</b> ANSWER1AAAAAB <b>[end dialogue]</b></details></details>
-<details><summary><b>REPLY1AAAAB</b></summary>
-<b>VICONIA:</b> ANSWER1AAAAB <b>[end dialogue]</b></details></details></details>
-<details><summary><b>REPLY1AAAB</b></summary>
-<b>VICONIA:</b> ANSWER1AAAB <b>[end dialogue]</b></details></details>
-<details><summary><b>REPLY1AAB</b></summary>
-<b>VICONIA:</b> ANSWER1AAB <b>[end dialogue]</b></details></blockquote></details>
-<details><summary><b>REPLY1AB</b></summary>
-<b>VICONIA:</b> ANSWER1AB <b>[end dialogue]</b></details></details>
-<details><summary><b>REPLY1B</b></summary>
-<b>VICONIA:</b> ANSWER1B <b>[end dialogue]</b></details></blockquote></details>
-<details><summary><b>REPLY2</b></summary>
-<b>VICONIA:</b> ANSWER2 <b>[end dialogue; romance broken, stays in party]</b></details></blockquote></details>
+<details><summary><b>Well, there is hardly anything redeeming or worthwhile in you either, so get used to it.</b></summary>
+<blockquote><b>VICONIA:</b> Indeed. I am despicable, am I? I am to be destroyed and murdered for no more cause than my race, is this how it is to be on the surface?
+<details><summary><b>Don't come crying to me, Viconia. No doubt most of what you get you deserve.</b></summary>
+<blockquote><b>VICONIA:</b> You arrogant iblith! Jal khaless zhah waela! All trust is foolish! Words to live by. <b>[end dialogue]</b></blockquote></details>
+<details><summary><b>I am sure it is not like that everywhere... and not with everybody. But you could certainly try harder, Viconia.</b></summary>
+<blockquote><b>VICONIA:</b> You know nothing! Shall I crawl on the ground, exposing my belly to every rivvil waiting with a knife to gut me? I think not. Leave me be, <code>CHARNAME</code>. <b>[end dialogue]</b></details></blockquote></details>
+<details><summary><b>You shouldn't judge all humans by the actions of a few, Viconia.</b></summary>
+<blockquote><b>VICONIA:</b> No? Shall I not judge them by the farmer in Beregost, or by the fanatics who would have burned me alive, or by the countless peasants who have hunted me?<br>
+VICONIA: Name me one surface-dweller who has treated me with ANY civility!
+<details><summary><b>Well... what about me, for instance?</b></summary>
+<blockquote><b>VICONIA:</b> You?! You gather fools like moths to a flame and wander without any knowledge of real experience! What do you know, moronic jaluk?! Now leave me be! <b>[end dialogue]</b></details>
+<details><summary><b>You get treated with the same civility that you show others, Viconia.</b></summary>
+<blockquote><b>VICONIA:</b> You know nothing! Shall I crawl on the ground, exposing my belly to every rivvil waiting with a knife to gut me? I think not. Leave me be, <code>CHARNAME</code>. <b>[end dialogue]</b></details></blockquote></details></blockquote></details>
 
 <p align=right><a href=https://github.com/Otherwisely/BG2-Romance-Expanded/wiki/Viconia-Romance-Transcript-(Unmodded-SOA)#top>back to top</a></p>
 
 ## LT11
-<b>VICONIA:</b> ROOT <kbd>AUDIO</kbd>
+<b>VICONIA:</b> I have acted... poorly towards you. I... I wish to apologize <kbd>VICONI72</kbd>
 
 <details><summary><b>REPLY1</b></summary>
 <blockquote><b>VICONIA:</b> ANSWER1
