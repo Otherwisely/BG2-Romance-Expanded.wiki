@@ -58,7 +58,7 @@ Use the dropdowns to navigate through dialogue options. Due to the converging an
 <b>VICONIA:</b> When I reached his farmhouse, I learned his true intentions. Somebody hit me in the back of my skull, and the ground rushed up to meet me.<br>
 <b>VICONIA:</b> I had grown weak in my trust. They chortled as I lost consciousness, saying how easy it had been and congratulating each other on a fine... a fine catch. 
 <details><summary><b>What happened next, Viconia? <i>(or)</i> <br>
-Those men are sick and twisted, Viconia. Don't judge all by the actions of a few.</b></summary>
+⯈ Those men are sick and twisted, Viconia. Don't judge all by the actions of a few.</b></summary>
 <blockquote><b>VICONIA:</b> I woke up to searing pain. While unconscious, they had abused and tortured me... then tried to bury their sins.<br>
 <b>VICONIA:</b> I could see nothing except for the lid of a coffin. They had buried me alive... a mistake not to kill me outright.<br>
 <b>VICONIA:</b> The fools knew the name 'drow', but were ignorant of my true spirit. Pain is the handmaiden of my people; their tortures were amateurish in comparison.<br>
@@ -126,7 +126,7 @@ Those men are sick and twisted, Viconia. Don't judge all by the actions of a few
 <b>VICONIA:</b> I have been thinking, a little. I have been thinking of the time I have spent with rivvil... the humans... and I have found nothing redeeming or worthwhile in them. <kbd>VICONI71</kbd>
 
 <table><tr><td>
-<i>If Jaheira's romance is active:</i>
+<details><summary><i>If Jaheira's romance is active</i></summary>
 
 <b>JAHEIRA:</b> Hmph. We are meant to find this a revelation, coming from you? It might surprise you to find that most would consider you without redeeming qualities either, drow. <kbd>JAHEIRI2</kbd>
 
@@ -136,25 +136,25 @@ Those men are sick and twisted, Viconia. Don't judge all by the actions of a few
 
 <b>VICONIA:</b> It was plenty to reduce my already poor view of rivvin, half-breed, which were my words to <code>CHARNAME</code>. Resume chewing cud and allow me to converse with him.
 
-► <b>I agree with Jaheira. I don't need to hear your commentary on humans when there's few enough qualities to redeem a drow.</b><br>
-<i>> Go to option 1 in main dialogue</i>
+⯈ <b>I agree with Jaheira. I don't need to hear your commentary on humans when there's few enough qualities to redeem a drow.</b><br>
+<i>➥ Go to option 1 in main dialogue</i>
 
-► <b>You shouldn't judge all humans by the actions of a few, Viconia.</b><br>
-<i>> Go to option 2 in main dialogue</i>
+⯈ <b>You shouldn't judge all humans by the actions of a few, Viconia.</b><br>
+<i>➥ Go to option 2 in main dialogue</i></details>
 </td></tr></table>
 
 <table><tr><td>
-<i>If Aerie's romance is active and Jaheira's romance is not:</i>
+<details><summary><i>If Aerie's romance is active and Jaheira's romance is not</i></summary>
 
 <b>AERIE:</b> And you probably wonder why they don't think much of you... or any drow, for that matter. <kbd>AERIED4</kbd>
 
 <b>VICONIA:</b> If I need to hear from our resident wingless pigeon, I will bang a drum. Otherwise, return to your pathetic cowering and let me speak. <kbd>VICONIC3</kbd>
 
-► <b>I agree with Aerie. I don't need to hear your commentary on humans when there's few enough qualities to redeem a drow.</b><br>
-<i>> Go to option 1 in main dialogue</i>
+▷ <b>I agree with Aerie. I don't need to hear your commentary on humans when there's few enough qualities to redeem a drow.</b><br>
+<i>➥ Go to option 1 in main dialogue</i>
 
-► <b>You shouldn't judge all humans by the actions of a few, Viconia.</b><br>
-<i>> Go to option 2 in main dialogue</i>
+▷ <b>You shouldn't judge all humans by the actions of a few, Viconia.</b><br>
+<i>➥ Go to option 2 in main dialogue</i></details>
 </td></tr></table>
 
 <details><summary><b>Well, there is hardly anything redeeming or worthwhile in you either, so get used to it.</b></summary>
@@ -174,7 +174,7 @@ VICONIA: Name me one surface-dweller who has treated me with ANY civility!
 <p align=right><a href=https://github.com/Otherwisely/BG2-Romance-Expanded/wiki/Viconia-Romance-Transcript-(Unmodded-SOA)#top>back to top</a></p>
 
 ## LT11
-<b>VICONIA:</b> I have acted... poorly towards you. I... I wish to apologize <kbd>VICONI72</kbd>
+<b>VICONIA:</b> I have acted... poorly towards you. I... I wish to apologize. <kbd>VICONI72</kbd>
 
 <details><summary><b>You? Apologize? The great and haughty Viconia?</b></summary>
 <blockquote><b>VICONIA:</b> Certainly, make fun if you wish, but you...did not deserve my insults. You are the only surfacer who has treated me fairly, and not demanded something in return. You... you are not too bad to travel with. For a lowly male, that is. 
@@ -195,40 +195,55 @@ VICONIA: Name me one surface-dweller who has treated me with ANY civility!
 <p align=right><a href=https://github.com/Otherwisely/BG2-Romance-Expanded/wiki/Viconia-Romance-Transcript-(Unmodded-SOA)#top>back to top</a></p>
 
 ## LT13
-<b>VICONIA:</b> ROOT <kbd>AUDIO</kbd>
+<b>VICONIA:</b> So... it must take a very driven man to lead his life always on the road. <kbd>VICONI73</kbd>
 
-<details><summary><b>REPLY1</b></summary>
-<blockquote><b>VICONIA:</b> ANSWER1
-<details><summary><b>REPLY1A</b></summary>
-<blockquote><b>VICONIA:</b> ANSWER1A
-<details><summary><b>REPLY1AA</b></summary>
-<blockquote><b>VICONIA:</b> ANSWER1AA
-<details><summary><b>REPLY1AAA</b></summary>
-<blockquote><b>VICONIA:</b> ANSWER1AAA
-<details><summary><b>ANSWER1AAAA</b></summary>
-<blockquote><b>VICONIA:</b> ANSWER1AAAA
-<details><summary><b>REPLY1AAAAA <i>(or)</i> <br>
-REPLY1AAAAA2</b></summary>
-<blockquote><b>VICONIA:</b> ANSWER1AAAAA
-<details><summary><b>REPLY1AAAAAA</b></summary>
-<blockquote><b>VICONIA:</b> ANSWER1AAAAAA
-<details><summary><b>REPLY1AAAAAAA</b></summary>
-<b>VICONIA:</b> ANSWER1AAAAAAA <b>[end dialogue]</b></details>
+<details><summary><b>If you must chatter with small talk, Viconia, do it with our other companions.</b></summary>
+<blockquote><b>VICONIA:</b> Well, if it is my "chatter" that bothers you, I shall leave you in quiet then, so you may exercise what little gray matter remains within your skull. <b>[end dialogue]</b></details></blockquote></details>
+<details><summary><b>I had little choice in the beginning, Viconia.</b></summary>
+<blockquote><b>VICONIA:</b> Perhaps so, but you dealt with Sarevok long ago, didn't you? What impelled you to continue your travels? No doubt the citizens of Baldur's Gate welcomed you.
+<details><summary><b>Enough chatter. I'd rather not talk about that.</b></summary>
+<blockquote></b>VICONIA:</b> Well, if it is my "chatter" that bothers you, I shall leave you in quiet then, so you may exercise what little gray matter remains within your skull. <b>[end dialogue]</b></blockquote></details>
+<details><summary><b>I'm not ready to settle... I still have questions that must be answered. <i>(or)</i><br>
+⯈ I might have stayed, but Baldur's Gate probably wasn't right for me.</b></summary>
+<blockquote><b>VICONIA:</b> Yes... You have a god's restless blood, a wondrous heritage. Chaos fills your life from one moment to the next, stirred by your potency.
+<details><summary><b>It was not by choice that my life is filled with chaos.</b></summary>
+<blockquote><b>VICONIA:</b> Oh come now... you have thrived on chaos, have you not? It has thrown challenge after challenge at you, and you have grown stronger and more powerful.<br>
+<b>VICONIA:</b> Or do you claim that you would have preferred to remain a lowly student in that Candlekeep of yours? Tied to the apron strings of your Gorion forever?
+<details><summary><b>I'll not speak of Gorion... or anything else for that matter. Go away.</b></summary>
+<blockquote><b>VICONIA:</b> Speaking to you is like addressing the open air at times, iblith. If you wish to be moronic, then so be it. <b>[end dialogue]</b></blockquote></details>
+<details><summary><b>I was happy in Candlekeep, and I would have stayed there if I had had the chance.</b></summary>
+<blockquote><b>VICONIA:</b> Hah! Your sentiment is simple, the philosophy of a kitten. If I gazed into your ear, would I see aught but gelatinous and cowardly goo within? Laughable. <b>[end dialogue]</b></blockquote></details>
+<details><summary><b>No... I suppose not.</b></summary>
+<b>➥ Proceed to VIRILITY</b></details></blockquote></details>
+<details><summary><b>Yes, I've grown rather fond of it. Few men have my advantages.</b></summary>
+<b>➥ Proceed to VIRILITY</b></details>
+<details><summary><b>I don't want to talk about this, Viconia. Chatter with someone else.</summary></b>
+<blockquote><b>VICONIA:</b> Well, if it is my "chatter" that bothers you, I shall leave you in quiet then, so you may exercise what little gray matter remains within your skull. </b>[end dialogue]</b></blockquote></details></details></blockquote></details>
 
-<details><summary><b>REPLY1AAAAAB</b></summary>
-<b>VICONIA:</b> ANSWER1AAAAAB <b>[end dialogue]</b></details></details>
-<details><summary><b>REPLY1AAAAB</b></summary>
-<b>VICONIA:</b> ANSWER1AAAAB <b>[end dialogue]</b></details></details></details>
-<details><summary><b>REPLY1AAAB</b></summary>
-<b>VICONIA:</b> ANSWER1AAAB <b>[end dialogue]</b></details></details>
-<details><summary><b>REPLY1AAB</b></summary>
-<b>VICONIA:</b> ANSWER1AAB <b>[end dialogue]</b></details></blockquote></details>
-<details><summary><b>REPLY1AB</b></summary>
-<b>VICONIA:</b> ANSWER1AB <b>[end dialogue]</b></details></details>
-<details><summary><b>REPLY1B</b></summary>
-<b>VICONIA:</b> ANSWER1B <b>[end dialogue]</b></details></blockquote></details>
-<details><summary><b>REPLY2</b></summary>
-<b>VICONIA:</b> ANSWER2 <b>[end dialogue; romance broken, stays in party]</b></details></blockquote></details>
+<details><summary><b>That is the type of man I am.</b></summary>
+<blockquote><b>VICONIA:</b> Yes, I have noticed the type of man that you are. Intense, determined, strong... all qualities that I have grown to like most in colnbluth exist in you.
+<details><summary>Does colnbluth mean outsiders? I thought you didn't like the qualities of any non-drow.</summary>
+<blockquote>VICONIA: True for the most part, but I look upon you and I see great drive and determination. This is something the elven folk do not possess.<br>
+VICONIA: Our long lives are static; we feel no urgency. Despite appearance, we become complacent. If the drow had your drive... it would be a Second Age of conquest.
+<details><summary>I'm so glad you approve.</summary>
+<blockquote>VICONIA: It is unfortunate that the good traits of most colnbluth are held in pale little lives no longer than a firefly's. Here and there they flicker, then sad death.
+<details><summary>There you go, being a bitch again.</summary>
+<blockquote>VICONIA: Speaking to you is like addressing the open air at times, iblith. If you wish to be moronic, then so be it. [end dialogue]</details>
+<details><summary>You could try a bit of humanity yourself, Viconia.</summary>
+<blockquote>VICONIA: Hah! Your sentiment is simple, the philosophy of a kitten. If I gazed into your ear, would I see aught but gelatinous and cowardly goo within? Laughable. [end dialogue]</details></details>
+<details><summary>That doesn't sound like any elves I know.</summary>
+<blockquote>VICONIA: I am no surface elf, despite similarity in my limber, ageless body. How about it, <CHARNAME>...? Do you see something in my own elven features that you like?
+<details><summary>I'm not going down this road again; forget it. <i>(or)</i><br>
+⯈ No, Viconia, I don't.</summary>
+<blockquote>VICONIA: You deny your fawning male urges, but I know where your god's blood flows, and I laugh at the flaccid path you force it to take. Be gone from my sight, coward. [end dialogue]</details>
+<details><summary>Of course I do, Viconia. You're beautiful.</summary>
+<blockquote>VICONIA: A compliment I'll accept, though it comes from a fawning coward that too often recoils from his own nature. Be gone from my sight for now, iblith. [end dialogue]</details></details>
+<details><summary>Your meandering is beginning to grow tiresome, Viconia.</summary>
+<blockquote>VICONIA: Speaking to you is like addressing the open air at times, iblith. If you wish to be moronic, then so be it. [end dialogue]</blockquote></details></details>
+<details><summary>I don't know where you're going with this, but knock it off. I'm not interested.</summary>
+<blockquote>VICONIA: Well, if it is my "chatter" that bothers you, I shall leave you in quiet then, so you may exercise what little gray matter remains within your skull. [end dialogue]</details></details></blockquote></blockquote></blockquote></details>
+
+### VIRILITY
 
 <p align=right><a href=https://github.com/Otherwisely/BG2-Romance-Expanded/wiki/Viconia-Romance-Transcript-(Unmodded-SOA)#top>back to top</a></p>
 
