@@ -150,10 +150,10 @@ Use the dropdowns to navigate through dialogue options. Due to the converging an
 
 <b>VICONIA:</b> If I need to hear from our resident wingless pigeon, I will bang a drum. Otherwise, return to your pathetic cowering and let me speak. <kbd>VICONIC3</kbd>
 
-▷ <b>I agree with Aerie. I don't need to hear your commentary on humans when there's few enough qualities to redeem a drow.</b><br>
+⯈ <b>I agree with Aerie. I don't need to hear your commentary on humans when there's few enough qualities to redeem a drow.</b><br>
 <i>➥ Go to option 1 in main dialogue</i>
 
-▷ <b>You shouldn't judge all humans by the actions of a few, Viconia.</b><br>
+⯈ <b>You shouldn't judge all humans by the actions of a few, Viconia.</b><br>
 <i>➥ Go to option 2 in main dialogue</i></details>
 </td></tr></table>
 
