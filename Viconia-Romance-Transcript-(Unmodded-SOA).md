@@ -241,9 +241,14 @@ VICONIA: Our long lives are static; we feel no urgency. Despite appearance, we b
 <details><summary>Your meandering is beginning to grow tiresome, Viconia.</summary>
 <blockquote>VICONIA: Speaking to you is like addressing the open air at times, iblith. If you wish to be moronic, then so be it. [end dialogue]</blockquote></details></details>
 <details><summary>I don't know where you're going with this, but knock it off. I'm not interested.</summary>
-<blockquote>VICONIA: Well, if it is my "chatter" that bothers you, I shall leave you in quiet then, so you may exercise what little gray matter remains within your skull. [end dialogue]</details></details></blockquote></blockquote></blockquote></details>
+<blockquote>VICONIA: Well, if it is my "chatter" that bothers you, I shall leave you in quiet then, so you may exercise what little gray matter remains within your skull. [end dialogue]</details></details></blockquote></blockquote></blockquote></details></blockquote>
 
 ### VIRILITY
+<blockquote><b>VICONIA:</b> That is what I like to hear. Such words display your virility and stir my passions. I suddenly have fond images of a half-god's strong hand stroking my dark skin...
+<details><summary>If you like, I could make that fantasy of yours come true...</summary>
+<blockquote>VICONIA: Hah! A lowly jaluk? Touching me? You are but a s'lurppin wae, and I recoil from your male weakness. Watch how you address your betters in the future. [end dialogue]</blockquote></details>
+<details><summary>Whatever, Viconia. Let's just get back to our traveling, shall we?</summary>
+<blockquote>VICONIA: You deny your fawning male urges, but I know where your god's blood flows, and I laugh at the flaccid path you force it to take. Be gone from my sight, coward. [end dialogue]</blockquote></details></details></blockquote>
 
 <p align=right><a href=https://github.com/Otherwisely/BG2-Romance-Expanded/wiki/Viconia-Romance-Transcript-(Unmodded-SOA)#top>back to top</a></p>
 
