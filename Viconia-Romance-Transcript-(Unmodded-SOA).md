@@ -214,9 +214,9 @@ VICONIA: Name me one surface-dweller who has treated me with ANY civility!
 <details><summary><b>I was happy in Candlekeep, and I would have stayed there if I had had the chance.</b></summary>
 <blockquote><b>VICONIA:</b> Hah! Your sentiment is simple, the philosophy of a kitten. If I gazed into your ear, would I see aught but gelatinous and cowardly goo within? Laughable. <b>[end dialogue]</b></blockquote></details>
 <details><summary><b>No... I suppose not.</b></summary>
-<b>➥ Proceed to VIRILITY</b></details></blockquote></details>
+<b>➥ Proceed to <a href=https://github.com/Otherwisely/BG2-Romance-Expanded/wiki/Viconia-Romance-Transcript-(Unmodded-SOA)#virility>VIRILITY</a></b></details></blockquote></details>
 <details><summary><b>Yes, I've grown rather fond of it. Few men have my advantages.</b></summary>
-<b>➥ Proceed to VIRILITY</b></details>
+<b>➥ Proceed to <a href=https://github.com/Otherwisely/BG2-Romance-Expanded/wiki/Viconia-Romance-Transcript-(Unmodded-SOA)#virility>VIRILITY</a></b></details>
 <details><summary><b>I don't want to talk about this, Viconia. Chatter with someone else.</summary></b>
 <blockquote><b>VICONIA:</b> Well, if it is my "chatter" that bothers you, I shall leave you in quiet then, so you may exercise what little gray matter remains within your skull. </b>[end dialogue]</b></blockquote></details></details></blockquote></details>
 
