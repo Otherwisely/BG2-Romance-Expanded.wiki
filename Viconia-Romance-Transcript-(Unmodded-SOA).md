@@ -253,7 +253,53 @@ VICONIA: Our long lives are static; we feel no urgency. Despite appearance, we b
 <p align=right><a href=https://github.com/Otherwisely/BG2-Romance-Expanded/wiki/Viconia-Romance-Transcript-(Unmodded-SOA)#top>back to top</a></p>
 
 ## LT15
-<b>VICONIA:</b> ROOT <kbd>AUDIO</kbd>
+<b>VICONIA:</b> I have been thinking, and I think that I may have been exceedingly harsh in my treatment of you once again. <kbd>VICONI74</kbd>
+
+<table><tr><td>
+<details><summary><i>If Jaheira's romance is active</i></summary>
+
+<b>JAHEIRA:</b> You spit your venom in so many directions, drow, I find it surprising that you think none would fall on him. Perhaps you think your motives are not transparent. <kbd>JAHEIRI3</kbd>
+
+<b>VICONIA:</b> As transparent, perhaps, as your need to muscle your way into the business of others. You have the temperament of a high-strung poodle, druid... I find it surprising that your husband lived as long as he did. <kbd>VICONID2</kbd>
+
+<b>JAHEIRA:</b> Utter his name not, drow. I'll not have you defile his memory, I warn you.  
+
+<b>VICONIA:</b> Your memory of him seems selective and short, but I remember him well. A bag on his head and I might have shown him what pleasures he was missing by—
+
+<b>JAHEIRA:</b> Enough! Enough!! Khalid would never... I would never... enough!! I will not tolerate this, I swear I will kill you!!   
+
+<b>VICONIA:</b> Calm yourself, half-elf. You earned this anger by disrupting my words to <code>CHARNAME</code>. I was simply saying that I regret my earlier words to him... and I regret little.
+
+<i>➥ Proceed to main dialogue</i>
+</td></tr></table>
+
+<table><tr><td>
+<details><summary><i>If Aerie's romance is active and Jaheira's romance is not</i></summary>
+
+<b>AERIE:</b> You are 'exceedingly harsh' in your treatment of everyone, Viconia. Why should he be any different? <kbd>AERIED5</kbd>
+
+<b>VICONIA:</b> Well, for starters, he is far more worthy of my respect than a mooning cripple like yourself. Perhaps you should flap helplessly a bit further away and allow your betters to speak. <kbd>VICONIC4</kbd>
+
+<b>AERIE:</b> I can't imagine what you think to accomplish. You think <code>CHARNAME</code> doesn't see the saliva dripping from your fangs? You're not worthy of him, Viconia.
+
+<b>VICONIA:</b> And I suppose a mewling kitten like yourself is? Do not make me laugh, wingless one. You are not even worthy of licking <code>CHARNAME<code>'s bootheel. 
+
+<b>AERIE:</b> M-maybe <code>CHARNAME</code> doesn't care for your lusts, drow. Evil like yours isn't seductive, it's just sick, and... and seeing you crawl all over <code>CHARNAME</code>> makes me retch. 
+
+<b>VICONIA:</b> It takes strength in a man to gain my attention, little fool. I am sure he has no interest in one who can barely pull herself together to utter a sentence. But do not take my word for it. What do you say, <code>CHARNAME</code>? Is there attraction this elf's constant whining? Maybe you find her helpless stuttering amusing? 
+
+<details><summary><b>Leave her alone, Viconia. I like Aerie far more than I like you. <i>(or)</i> <br>
+⯈ I enjoy Aerie's company, and that's all there is to it.</b></summary>
+<b>VICONIA:</b> I see. Obviously you are a weaker male than I thought. Enjoy the cripple, fool, but when you finally find her stale and slaver after me, you'll be left wanting. <b>[end dialogue; romance broken, stays in party]</b></details>
+
+<details><summary><b>There is no attraction between me and Aerie, no. <i>(or)</i> <br>
+⯈ She is annoying, that's true, but I've tolerated her so far.</b></summary>
+<b>AERIE:</b> F-fine, then. If... if that's what you want, <CHARNAME>, then she's all yours. Obviously you are not the man I thought you to be. <b>[Aerie romance broken, stays in party]</b>
+
+<b>VICONIA:<</b> Now the fool is dealt with, there is the matter of... my apology. I do not do so often, <CHARNAME>, but as I said... I may have been too harsh when we spoke last.
+
+<i>➥ Proceed to rest of the dialogue</i></details>
+</td></tr></table>
 
 <details><summary><b>REPLY1</b></summary>
 <blockquote><b>VICONIA:</b> ANSWER1
