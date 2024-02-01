@@ -330,28 +330,27 @@ VICONIA: Our long lives are static; we feel no urgency. Despite appearance, we b
 <blockquote><b>VICONIA:</b> ANSWER1AAA
 <details><summary><b>ANSWER1AAAA</b></summary>
 <blockquote><b>VICONIA:</b> ANSWER1AAAA
-<details><summary><b>REPLY1AAAAA <i>(or)</i> <br>
-REPLY1AAAAA2</b></summary>
+<details><summary><b>REPLY1AAAAA</summary>
 <blockquote><b>VICONIA:</b> ANSWER1AAAAA
 <details><summary><b>REPLY1AAAAAA</b></summary>
 <blockquote><b>VICONIA:</b> ANSWER1AAAAAA
 <details><summary><b>REPLY1AAAAAAA</b></summary>
-<b>VICONIA:</b> ANSWER1AAAAAAA <b>[end dialogue]</b></details>
+<blockquote><b>VICONIA:</b> ANSWER1AAAAAAA <b>[end dialogue]</b></details>
 
 <details><summary><b>REPLY1AAAAAB</b></summary>
-<b>VICONIA:</b> ANSWER1AAAAAB <b>[end dialogue]</b></details></details>
+<blockquote><b>VICONIA:</b> ANSWER1AAAAAB <b>[end dialogue]</b></details></details>
 <details><summary><b>REPLY1AAAAB</b></summary>
-<b>VICONIA:</b> ANSWER1AAAAB <b>[end dialogue]</b></details></details></details>
+<blockquote><b>VICONIA:</b> ANSWER1AAAAB <b>[end dialogue]</b></details></details></details>
 <details><summary><b>REPLY1AAAB</b></summary>
-<b>VICONIA:</b> ANSWER1AAAB <b>[end dialogue]</b></details></details>
+<blockquote><b>VICONIA:</b> ANSWER1AAAB <b>[end dialogue]</b></details></details>
 <details><summary><b>REPLY1AAB</b></summary>
-<b>VICONIA:</b> ANSWER1AAB <b>[end dialogue]</b></details></blockquote></details>
+<blockquote><b>VICONIA:</b> ANSWER1AAB <b>[end dialogue]</b></details></blockquote></details>
 <details><summary><b>REPLY1AB</b></summary>
-<b>VICONIA:</b> ANSWER1AB <b>[end dialogue]</b></details></details>
+<blockquote><b>VICONIA:</b> ANSWER1AB <b>[end dialogue]</b></details></details>
 <details><summary><b>REPLY1B</b></summary>
-<b>VICONIA:</b> ANSWER1B <b>[end dialogue]</b></details></blockquote></details>
+<blockquote><b>VICONIA:</b> ANSWER1B <b>[end dialogue]</b></details></blockquote></details>
 <details><summary><b>REPLY2</b></summary>
-<b>VICONIA:</b> ANSWER2 <b>[end dialogue; romance broken, stays in party]</b></details></blockquote></details>
+<blockquote><b>VICONIA:</b> ANSWER2 <b>[end dialogue; romance broken, stays in party]</b></details></blockquote></details>
 
 <p align=right><a href=https://github.com/Otherwisely/BG2-Romance-Expanded/wiki/Viconia-Romance-Transcript-(Unmodded-SOA)#top>back to top</a></p>
 
@@ -368,28 +367,27 @@ REPLY1AAAAA2</b></summary>
 <blockquote><b>VICONIA:</b> ANSWER1AAA
 <details><summary><b>ANSWER1AAAA</b></summary>
 <blockquote><b>VICONIA:</b> ANSWER1AAAA
-<details><summary><b>REPLY1AAAAA <i>(or)</i> <br>
-REPLY1AAAAA2</b></summary>
+<details><summary><b>REPLY1AAAAA</summary>
 <blockquote><b>VICONIA:</b> ANSWER1AAAAA
 <details><summary><b>REPLY1AAAAAA</b></summary>
 <blockquote><b>VICONIA:</b> ANSWER1AAAAAA
 <details><summary><b>REPLY1AAAAAAA</b></summary>
-<b>VICONIA:</b> ANSWER1AAAAAAA <b>[end dialogue]</b></details>
+<blockquote><b>VICONIA:</b> ANSWER1AAAAAAA <b>[end dialogue]</b></details>
 
 <details><summary><b>REPLY1AAAAAB</b></summary>
-<b>VICONIA:</b> ANSWER1AAAAAB <b>[end dialogue]</b></details></details>
+<blockquote><b>VICONIA:</b> ANSWER1AAAAAB <b>[end dialogue]</b></details></details>
 <details><summary><b>REPLY1AAAAB</b></summary>
-<b>VICONIA:</b> ANSWER1AAAAB <b>[end dialogue]</b></details></details></details>
+<blockquote><b>VICONIA:</b> ANSWER1AAAAB <b>[end dialogue]</b></details></details></details>
 <details><summary><b>REPLY1AAAB</b></summary>
-<b>VICONIA:</b> ANSWER1AAAB <b>[end dialogue]</b></details></details>
+<blockquote><b>VICONIA:</b> ANSWER1AAAB <b>[end dialogue]</b></details></details>
 <details><summary><b>REPLY1AAB</b></summary>
-<b>VICONIA:</b> ANSWER1AAB <b>[end dialogue]</b></details></blockquote></details>
+<blockquote><b>VICONIA:</b> ANSWER1AAB <b>[end dialogue]</b></details></blockquote></details>
 <details><summary><b>REPLY1AB</b></summary>
-<b>VICONIA:</b> ANSWER1AB <b>[end dialogue]</b></details></details>
+<blockquote><b>VICONIA:</b> ANSWER1AB <b>[end dialogue]</b></details></details>
 <details><summary><b>REPLY1B</b></summary>
-<b>VICONIA:</b> ANSWER1B <b>[end dialogue]</b></details></blockquote></details>
+<blockquote><b>VICONIA:</b> ANSWER1B <b>[end dialogue]</b></details></blockquote></details>
 <details><summary><b>REPLY2</b></summary>
-<b>VICONIA:</b> ANSWER2 <b>[end dialogue; romance broken, stays in party]</b></details></blockquote></details>
+<blockquote><b>VICONIA:</b> ANSWER2 <b>[end dialogue; romance broken, stays in party]</b></details></blockquote></details>
 
 <p align=right><a href=https://github.com/Otherwisely/BG2-Romance-Expanded/wiki/Viconia-Romance-Transcript-(Unmodded-SOA)#top>back to top</a></p>
 
@@ -406,28 +404,27 @@ REPLY1AAAAA2</b></summary>
 <blockquote><b>VICONIA:</b> ANSWER1AAA
 <details><summary><b>ANSWER1AAAA</b></summary>
 <blockquote><b>VICONIA:</b> ANSWER1AAAA
-<details><summary><b>REPLY1AAAAA <i>(or)</i> <br>
-REPLY1AAAAA2</b></summary>
+<details><summary><b>REPLY1AAAAA</summary>
 <blockquote><b>VICONIA:</b> ANSWER1AAAAA
 <details><summary><b>REPLY1AAAAAA</b></summary>
 <blockquote><b>VICONIA:</b> ANSWER1AAAAAA
 <details><summary><b>REPLY1AAAAAAA</b></summary>
-<b>VICONIA:</b> ANSWER1AAAAAAA <b>[end dialogue]</b></details>
+<blockquote><b>VICONIA:</b> ANSWER1AAAAAAA <b>[end dialogue]</b></details>
 
 <details><summary><b>REPLY1AAAAAB</b></summary>
-<b>VICONIA:</b> ANSWER1AAAAAB <b>[end dialogue]</b></details></details>
+<blockquote><b>VICONIA:</b> ANSWER1AAAAAB <b>[end dialogue]</b></details></details>
 <details><summary><b>REPLY1AAAAB</b></summary>
-<b>VICONIA:</b> ANSWER1AAAAB <b>[end dialogue]</b></details></details></details>
+<blockquote><b>VICONIA:</b> ANSWER1AAAAB <b>[end dialogue]</b></details></details></details>
 <details><summary><b>REPLY1AAAB</b></summary>
-<b>VICONIA:</b> ANSWER1AAAB <b>[end dialogue]</b></details></details>
+<blockquote><b>VICONIA:</b> ANSWER1AAAB <b>[end dialogue]</b></details></details>
 <details><summary><b>REPLY1AAB</b></summary>
-<b>VICONIA:</b> ANSWER1AAB <b>[end dialogue]</b></details></blockquote></details>
+<blockquote><b>VICONIA:</b> ANSWER1AAB <b>[end dialogue]</b></details></blockquote></details>
 <details><summary><b>REPLY1AB</b></summary>
-<b>VICONIA:</b> ANSWER1AB <b>[end dialogue]</b></details></details>
+<blockquote><b>VICONIA:</b> ANSWER1AB <b>[end dialogue]</b></details></details>
 <details><summary><b>REPLY1B</b></summary>
-<b>VICONIA:</b> ANSWER1B <b>[end dialogue]</b></details></blockquote></details>
+<blockquote><b>VICONIA:</b> ANSWER1B <b>[end dialogue]</b></details></blockquote></details>
 <details><summary><b>REPLY2</b></summary>
-<b>VICONIA:</b> ANSWER2 <b>[end dialogue; romance broken, stays in party]</b></details></blockquote></details>
+<blockquote><b>VICONIA:</b> ANSWER2 <b>[end dialogue; romance broken, stays in party]</b></details></blockquote></details>
 
 <p align=right><a href=https://github.com/Otherwisely/BG2-Romance-Expanded/wiki/Viconia-Romance-Transcript-(Unmodded-SOA)#top>back to top</a></p>
 
@@ -444,28 +441,27 @@ REPLY1AAAAA2</b></summary>
 <blockquote><b>VICONIA:</b> ANSWER1AAA
 <details><summary><b>ANSWER1AAAA</b></summary>
 <blockquote><b>VICONIA:</b> ANSWER1AAAA
-<details><summary><b>REPLY1AAAAA <i>(or)</i> <br>
-REPLY1AAAAA2</b></summary>
+<details><summary><b>REPLY1AAAAA</summary>
 <blockquote><b>VICONIA:</b> ANSWER1AAAAA
 <details><summary><b>REPLY1AAAAAA</b></summary>
 <blockquote><b>VICONIA:</b> ANSWER1AAAAAA
 <details><summary><b>REPLY1AAAAAAA</b></summary>
-<b>VICONIA:</b> ANSWER1AAAAAAA <b>[end dialogue]</b></details>
+<blockquote><b>VICONIA:</b> ANSWER1AAAAAAA <b>[end dialogue]</b></details>
 
 <details><summary><b>REPLY1AAAAAB</b></summary>
-<b>VICONIA:</b> ANSWER1AAAAAB <b>[end dialogue]</b></details></details>
+<blockquote><b>VICONIA:</b> ANSWER1AAAAAB <b>[end dialogue]</b></details></details>
 <details><summary><b>REPLY1AAAAB</b></summary>
-<b>VICONIA:</b> ANSWER1AAAAB <b>[end dialogue]</b></details></details></details>
+<blockquote><b>VICONIA:</b> ANSWER1AAAAB <b>[end dialogue]</b></details></details></details>
 <details><summary><b>REPLY1AAAB</b></summary>
-<b>VICONIA:</b> ANSWER1AAAB <b>[end dialogue]</b></details></details>
+<blockquote><b>VICONIA:</b> ANSWER1AAAB <b>[end dialogue]</b></details></details>
 <details><summary><b>REPLY1AAB</b></summary>
-<b>VICONIA:</b> ANSWER1AAB <b>[end dialogue]</b></details></blockquote></details>
+<blockquote><b>VICONIA:</b> ANSWER1AAB <b>[end dialogue]</b></details></blockquote></details>
 <details><summary><b>REPLY1AB</b></summary>
-<b>VICONIA:</b> ANSWER1AB <b>[end dialogue]</b></details></details>
+<blockquote><b>VICONIA:</b> ANSWER1AB <b>[end dialogue]</b></details></details>
 <details><summary><b>REPLY1B</b></summary>
-<b>VICONIA:</b> ANSWER1B <b>[end dialogue]</b></details></blockquote></details>
+<blockquote><b>VICONIA:</b> ANSWER1B <b>[end dialogue]</b></details></blockquote></details>
 <details><summary><b>REPLY2</b></summary>
-<b>VICONIA:</b> ANSWER2 <b>[end dialogue; romance broken, stays in party]</b></details></blockquote></details>
+<blockquote><b>VICONIA:</b> ANSWER2 <b>[end dialogue; romance broken, stays in party]</b></details></blockquote></details>
 
 <p align=right><a href=https://github.com/Otherwisely/BG2-Romance-Expanded/wiki/Viconia-Romance-Transcript-(Unmodded-SOA)#top>back to top</a></p>
 
@@ -482,28 +478,27 @@ REPLY1AAAAA2</b></summary>
 <blockquote><b>VICONIA:</b> ANSWER1AAA
 <details><summary><b>ANSWER1AAAA</b></summary>
 <blockquote><b>VICONIA:</b> ANSWER1AAAA
-<details><summary><b>REPLY1AAAAA <i>(or)</i> <br>
-REPLY1AAAAA2</b></summary>
+<details><summary><b>REPLY1AAAAA</summary>
 <blockquote><b>VICONIA:</b> ANSWER1AAAAA
 <details><summary><b>REPLY1AAAAAA</b></summary>
 <blockquote><b>VICONIA:</b> ANSWER1AAAAAA
 <details><summary><b>REPLY1AAAAAAA</b></summary>
-<b>VICONIA:</b> ANSWER1AAAAAAA <b>[end dialogue]</b></details>
+<blockquote><b>VICONIA:</b> ANSWER1AAAAAAA <b>[end dialogue]</b></details>
 
 <details><summary><b>REPLY1AAAAAB</b></summary>
-<b>VICONIA:</b> ANSWER1AAAAAB <b>[end dialogue]</b></details></details>
+<blockquote><b>VICONIA:</b> ANSWER1AAAAAB <b>[end dialogue]</b></details></details>
 <details><summary><b>REPLY1AAAAB</b></summary>
-<b>VICONIA:</b> ANSWER1AAAAB <b>[end dialogue]</b></details></details></details>
+<blockquote><b>VICONIA:</b> ANSWER1AAAAB <b>[end dialogue]</b></details></details></details>
 <details><summary><b>REPLY1AAAB</b></summary>
-<b>VICONIA:</b> ANSWER1AAAB <b>[end dialogue]</b></details></details>
+<blockquote><b>VICONIA:</b> ANSWER1AAAB <b>[end dialogue]</b></details></details>
 <details><summary><b>REPLY1AAB</b></summary>
-<b>VICONIA:</b> ANSWER1AAB <b>[end dialogue]</b></details></blockquote></details>
+<blockquote><b>VICONIA:</b> ANSWER1AAB <b>[end dialogue]</b></details></blockquote></details>
 <details><summary><b>REPLY1AB</b></summary>
-<b>VICONIA:</b> ANSWER1AB <b>[end dialogue]</b></details></details>
+<blockquote><b>VICONIA:</b> ANSWER1AB <b>[end dialogue]</b></details></details>
 <details><summary><b>REPLY1B</b></summary>
-<b>VICONIA:</b> ANSWER1B <b>[end dialogue]</b></details></blockquote></details>
+<blockquote><b>VICONIA:</b> ANSWER1B <b>[end dialogue]</b></details></blockquote></details>
 <details><summary><b>REPLY2</b></summary>
-<b>VICONIA:</b> ANSWER2 <b>[end dialogue; romance broken, stays in party]</b></details></blockquote></details>
+<blockquote><b>VICONIA:</b> ANSWER2 <b>[end dialogue; romance broken, stays in party]</b></details></blockquote></details>
 
 <p align=right><a href=https://github.com/Otherwisely/BG2-Romance-Expanded/wiki/Viconia-Romance-Transcript-(Unmodded-SOA)#top>back to top</a></p>
 
@@ -520,28 +515,27 @@ REPLY1AAAAA2</b></summary>
 <blockquote><b>VICONIA:</b> ANSWER1AAA
 <details><summary><b>ANSWER1AAAA</b></summary>
 <blockquote><b>VICONIA:</b> ANSWER1AAAA
-<details><summary><b>REPLY1AAAAA <i>(or)</i> <br>
-REPLY1AAAAA2</b></summary>
+<details><summary><b>REPLY1AAAAA</summary>
 <blockquote><b>VICONIA:</b> ANSWER1AAAAA
 <details><summary><b>REPLY1AAAAAA</b></summary>
 <blockquote><b>VICONIA:</b> ANSWER1AAAAAA
 <details><summary><b>REPLY1AAAAAAA</b></summary>
-<b>VICONIA:</b> ANSWER1AAAAAAA <b>[end dialogue]</b></details>
+<blockquote><b>VICONIA:</b> ANSWER1AAAAAAA <b>[end dialogue]</b></details>
 
 <details><summary><b>REPLY1AAAAAB</b></summary>
-<b>VICONIA:</b> ANSWER1AAAAAB <b>[end dialogue]</b></details></details>
+<blockquote><b>VICONIA:</b> ANSWER1AAAAAB <b>[end dialogue]</b></details></details>
 <details><summary><b>REPLY1AAAAB</b></summary>
-<b>VICONIA:</b> ANSWER1AAAAB <b>[end dialogue]</b></details></details></details>
+<blockquote><b>VICONIA:</b> ANSWER1AAAAB <b>[end dialogue]</b></details></details></details>
 <details><summary><b>REPLY1AAAB</b></summary>
-<b>VICONIA:</b> ANSWER1AAAB <b>[end dialogue]</b></details></details>
+<blockquote><b>VICONIA:</b> ANSWER1AAAB <b>[end dialogue]</b></details></details>
 <details><summary><b>REPLY1AAB</b></summary>
-<b>VICONIA:</b> ANSWER1AAB <b>[end dialogue]</b></details></blockquote></details>
+<blockquote><b>VICONIA:</b> ANSWER1AAB <b>[end dialogue]</b></details></blockquote></details>
 <details><summary><b>REPLY1AB</b></summary>
-<b>VICONIA:</b> ANSWER1AB <b>[end dialogue]</b></details></details>
+<blockquote><b>VICONIA:</b> ANSWER1AB <b>[end dialogue]</b></details></details>
 <details><summary><b>REPLY1B</b></summary>
-<b>VICONIA:</b> ANSWER1B <b>[end dialogue]</b></details></blockquote></details>
+<blockquote><b>VICONIA:</b> ANSWER1B <b>[end dialogue]</b></details></blockquote></details>
 <details><summary><b>REPLY2</b></summary>
-<b>VICONIA:</b> ANSWER2 <b>[end dialogue; romance broken, stays in party]</b></details></blockquote></details>
+<blockquote><b>VICONIA:</b> ANSWER2 <b>[end dialogue; romance broken, stays in party]</b></details></blockquote></details>
 
 <p align=right><a href=https://github.com/Otherwisely/BG2-Romance-Expanded/wiki/Viconia-Romance-Transcript-(Unmodded-SOA)#top>back to top</a></p>
 
@@ -558,28 +552,27 @@ REPLY1AAAAA2</b></summary>
 <blockquote><b>VICONIA:</b> ANSWER1AAA
 <details><summary><b>ANSWER1AAAA</b></summary>
 <blockquote><b>VICONIA:</b> ANSWER1AAAA
-<details><summary><b>REPLY1AAAAA <i>(or)</i> <br>
-REPLY1AAAAA2</b></summary>
+<details><summary><b>REPLY1AAAAA</summary>
 <blockquote><b>VICONIA:</b> ANSWER1AAAAA
 <details><summary><b>REPLY1AAAAAA</b></summary>
 <blockquote><b>VICONIA:</b> ANSWER1AAAAAA
 <details><summary><b>REPLY1AAAAAAA</b></summary>
-<b>VICONIA:</b> ANSWER1AAAAAAA <b>[end dialogue]</b></details>
+<blockquote><b>VICONIA:</b> ANSWER1AAAAAAA <b>[end dialogue]</b></details>
 
 <details><summary><b>REPLY1AAAAAB</b></summary>
-<b>VICONIA:</b> ANSWER1AAAAAB <b>[end dialogue]</b></details></details>
+<blockquote><b>VICONIA:</b> ANSWER1AAAAAB <b>[end dialogue]</b></details></details>
 <details><summary><b>REPLY1AAAAB</b></summary>
-<b>VICONIA:</b> ANSWER1AAAAB <b>[end dialogue]</b></details></details></details>
+<blockquote><b>VICONIA:</b> ANSWER1AAAAB <b>[end dialogue]</b></details></details></details>
 <details><summary><b>REPLY1AAAB</b></summary>
-<b>VICONIA:</b> ANSWER1AAAB <b>[end dialogue]</b></details></details>
+<blockquote><b>VICONIA:</b> ANSWER1AAAB <b>[end dialogue]</b></details></details>
 <details><summary><b>REPLY1AAB</b></summary>
-<b>VICONIA:</b> ANSWER1AAB <b>[end dialogue]</b></details></blockquote></details>
+<blockquote><b>VICONIA:</b> ANSWER1AAB <b>[end dialogue]</b></details></blockquote></details>
 <details><summary><b>REPLY1AB</b></summary>
-<b>VICONIA:</b> ANSWER1AB <b>[end dialogue]</b></details></details>
+<blockquote><b>VICONIA:</b> ANSWER1AB <b>[end dialogue]</b></details></details>
 <details><summary><b>REPLY1B</b></summary>
-<b>VICONIA:</b> ANSWER1B <b>[end dialogue]</b></details></blockquote></details>
+<blockquote><b>VICONIA:</b> ANSWER1B <b>[end dialogue]</b></details></blockquote></details>
 <details><summary><b>REPLY2</b></summary>
-<b>VICONIA:</b> ANSWER2 <b>[end dialogue; romance broken, stays in party]</b></details></blockquote></details>
+<blockquote><b>VICONIA:</b> ANSWER2 <b>[end dialogue; romance broken, stays in party]</b></details></blockquote></details>
 
 <p align=right><a href=https://github.com/Otherwisely/BG2-Romance-Expanded/wiki/Viconia-Romance-Transcript-(Unmodded-SOA)#top>back to top</a></p>
 
@@ -596,28 +589,27 @@ REPLY1AAAAA2</b></summary>
 <blockquote><b>VICONIA:</b> ANSWER1AAA
 <details><summary><b>ANSWER1AAAA</b></summary>
 <blockquote><b>VICONIA:</b> ANSWER1AAAA
-<details><summary><b>REPLY1AAAAA <i>(or)</i> <br>
-REPLY1AAAAA2</b></summary>
+<details><summary><b>REPLY1AAAAA</summary>
 <blockquote><b>VICONIA:</b> ANSWER1AAAAA
 <details><summary><b>REPLY1AAAAAA</b></summary>
 <blockquote><b>VICONIA:</b> ANSWER1AAAAAA
 <details><summary><b>REPLY1AAAAAAA</b></summary>
-<b>VICONIA:</b> ANSWER1AAAAAAA <b>[end dialogue]</b></details>
+<blockquote><b>VICONIA:</b> ANSWER1AAAAAAA <b>[end dialogue]</b></details>
 
 <details><summary><b>REPLY1AAAAAB</b></summary>
-<b>VICONIA:</b> ANSWER1AAAAAB <b>[end dialogue]</b></details></details>
+<blockquote><b>VICONIA:</b> ANSWER1AAAAAB <b>[end dialogue]</b></details></details>
 <details><summary><b>REPLY1AAAAB</b></summary>
-<b>VICONIA:</b> ANSWER1AAAAB <b>[end dialogue]</b></details></details></details>
+<blockquote><b>VICONIA:</b> ANSWER1AAAAB <b>[end dialogue]</b></details></details></details>
 <details><summary><b>REPLY1AAAB</b></summary>
-<b>VICONIA:</b> ANSWER1AAAB <b>[end dialogue]</b></details></details>
+<blockquote><b>VICONIA:</b> ANSWER1AAAB <b>[end dialogue]</b></details></details>
 <details><summary><b>REPLY1AAB</b></summary>
-<b>VICONIA:</b> ANSWER1AAB <b>[end dialogue]</b></details></blockquote></details>
+<blockquote><b>VICONIA:</b> ANSWER1AAB <b>[end dialogue]</b></details></blockquote></details>
 <details><summary><b>REPLY1AB</b></summary>
-<b>VICONIA:</b> ANSWER1AB <b>[end dialogue]</b></details></details>
+<blockquote><b>VICONIA:</b> ANSWER1AB <b>[end dialogue]</b></details></details>
 <details><summary><b>REPLY1B</b></summary>
-<b>VICONIA:</b> ANSWER1B <b>[end dialogue]</b></details></blockquote></details>
+<blockquote><b>VICONIA:</b> ANSWER1B <b>[end dialogue]</b></details></blockquote></details>
 <details><summary><b>REPLY2</b></summary>
-<b>VICONIA:</b> ANSWER2 <b>[end dialogue; romance broken, stays in party]</b></details></blockquote></details>
+<blockquote><b>VICONIA:</b> ANSWER2 <b>[end dialogue; romance broken, stays in party]</b></details></blockquote></details>
 
 <p align=right><a href=https://github.com/Otherwisely/BG2-Romance-Expanded/wiki/Viconia-Romance-Transcript-(Unmodded-SOA)#top>back to top</a></p>
 
@@ -634,28 +626,27 @@ REPLY1AAAAA2</b></summary>
 <blockquote><b>VICONIA:</b> ANSWER1AAA
 <details><summary><b>ANSWER1AAAA</b></summary>
 <blockquote><b>VICONIA:</b> ANSWER1AAAA
-<details><summary><b>REPLY1AAAAA <i>(or)</i> <br>
-REPLY1AAAAA2</b></summary>
+<details><summary><b>REPLY1AAAAA</summary>
 <blockquote><b>VICONIA:</b> ANSWER1AAAAA
 <details><summary><b>REPLY1AAAAAA</b></summary>
 <blockquote><b>VICONIA:</b> ANSWER1AAAAAA
 <details><summary><b>REPLY1AAAAAAA</b></summary>
-<b>VICONIA:</b> ANSWER1AAAAAAA <b>[end dialogue]</b></details>
+<blockquote><b>VICONIA:</b> ANSWER1AAAAAAA <b>[end dialogue]</b></details>
 
 <details><summary><b>REPLY1AAAAAB</b></summary>
-<b>VICONIA:</b> ANSWER1AAAAAB <b>[end dialogue]</b></details></details>
+<blockquote><b>VICONIA:</b> ANSWER1AAAAAB <b>[end dialogue]</b></details></details>
 <details><summary><b>REPLY1AAAAB</b></summary>
-<b>VICONIA:</b> ANSWER1AAAAB <b>[end dialogue]</b></details></details></details>
+<blockquote><b>VICONIA:</b> ANSWER1AAAAB <b>[end dialogue]</b></details></details></details>
 <details><summary><b>REPLY1AAAB</b></summary>
-<b>VICONIA:</b> ANSWER1AAAB <b>[end dialogue]</b></details></details>
+<blockquote><b>VICONIA:</b> ANSWER1AAAB <b>[end dialogue]</b></details></details>
 <details><summary><b>REPLY1AAB</b></summary>
-<b>VICONIA:</b> ANSWER1AAB <b>[end dialogue]</b></details></blockquote></details>
+<blockquote><b>VICONIA:</b> ANSWER1AAB <b>[end dialogue]</b></details></blockquote></details>
 <details><summary><b>REPLY1AB</b></summary>
-<b>VICONIA:</b> ANSWER1AB <b>[end dialogue]</b></details></details>
+<blockquote><b>VICONIA:</b> ANSWER1AB <b>[end dialogue]</b></details></details>
 <details><summary><b>REPLY1B</b></summary>
-<b>VICONIA:</b> ANSWER1B <b>[end dialogue]</b></details></blockquote></details>
+<blockquote><b>VICONIA:</b> ANSWER1B <b>[end dialogue]</b></details></blockquote></details>
 <details><summary><b>REPLY2</b></summary>
-<b>VICONIA:</b> ANSWER2 <b>[end dialogue; romance broken, stays in party]</b></details></blockquote></details>
+<blockquote><b>VICONIA:</b> ANSWER2 <b>[end dialogue; romance broken, stays in party]</b></details></blockquote></details>
 
 <p align=right><a href=https://github.com/Otherwisely/BG2-Romance-Expanded/wiki/Viconia-Romance-Transcript-(Unmodded-SOA)#top>back to top</a></p>
 
@@ -672,28 +663,27 @@ REPLY1AAAAA2</b></summary>
 <blockquote><b>VICONIA:</b> ANSWER1AAA
 <details><summary><b>ANSWER1AAAA</b></summary>
 <blockquote><b>VICONIA:</b> ANSWER1AAAA
-<details><summary><b>REPLY1AAAAA <i>(or)</i> <br>
-REPLY1AAAAA2</b></summary>
+<details><summary><b>REPLY1AAAAA</summary>
 <blockquote><b>VICONIA:</b> ANSWER1AAAAA
 <details><summary><b>REPLY1AAAAAA</b></summary>
 <blockquote><b>VICONIA:</b> ANSWER1AAAAAA
 <details><summary><b>REPLY1AAAAAAA</b></summary>
-<b>VICONIA:</b> ANSWER1AAAAAAA <b>[end dialogue]</b></details>
+<blockquote><b>VICONIA:</b> ANSWER1AAAAAAA <b>[end dialogue]</b></details>
 
 <details><summary><b>REPLY1AAAAAB</b></summary>
-<b>VICONIA:</b> ANSWER1AAAAAB <b>[end dialogue]</b></details></details>
+<blockquote><b>VICONIA:</b> ANSWER1AAAAAB <b>[end dialogue]</b></details></details>
 <details><summary><b>REPLY1AAAAB</b></summary>
-<b>VICONIA:</b> ANSWER1AAAAB <b>[end dialogue]</b></details></details></details>
+<blockquote><b>VICONIA:</b> ANSWER1AAAAB <b>[end dialogue]</b></details></details></details>
 <details><summary><b>REPLY1AAAB</b></summary>
-<b>VICONIA:</b> ANSWER1AAAB <b>[end dialogue]</b></details></details>
+<blockquote><b>VICONIA:</b> ANSWER1AAAB <b>[end dialogue]</b></details></details>
 <details><summary><b>REPLY1AAB</b></summary>
-<b>VICONIA:</b> ANSWER1AAB <b>[end dialogue]</b></details></blockquote></details>
+<blockquote><b>VICONIA:</b> ANSWER1AAB <b>[end dialogue]</b></details></blockquote></details>
 <details><summary><b>REPLY1AB</b></summary>
-<b>VICONIA:</b> ANSWER1AB <b>[end dialogue]</b></details></details>
+<blockquote><b>VICONIA:</b> ANSWER1AB <b>[end dialogue]</b></details></details>
 <details><summary><b>REPLY1B</b></summary>
-<b>VICONIA:</b> ANSWER1B <b>[end dialogue]</b></details></blockquote></details>
+<blockquote><b>VICONIA:</b> ANSWER1B <b>[end dialogue]</b></details></blockquote></details>
 <details><summary><b>REPLY2</b></summary>
-<b>VICONIA:</b> ANSWER2 <b>[end dialogue; romance broken, stays in party]</b></details></blockquote></details>
+<blockquote><b>VICONIA:</b> ANSWER2 <b>[end dialogue; romance broken, stays in party]</b></details></blockquote></details>
 
 <p align=right><a href=https://github.com/Otherwisely/BG2-Romance-Expanded/wiki/Viconia-Romance-Transcript-(Unmodded-SOA)#top>back to top</a></p>
 
@@ -710,28 +700,27 @@ REPLY1AAAAA2</b></summary>
 <blockquote><b>VICONIA:</b> ANSWER1AAA
 <details><summary><b>ANSWER1AAAA</b></summary>
 <blockquote><b>VICONIA:</b> ANSWER1AAAA
-<details><summary><b>REPLY1AAAAA <i>(or)</i> <br>
-REPLY1AAAAA2</b></summary>
+<details><summary><b>REPLY1AAAAA</summary>
 <blockquote><b>VICONIA:</b> ANSWER1AAAAA
 <details><summary><b>REPLY1AAAAAA</b></summary>
 <blockquote><b>VICONIA:</b> ANSWER1AAAAAA
 <details><summary><b>REPLY1AAAAAAA</b></summary>
-<b>VICONIA:</b> ANSWER1AAAAAAA <b>[end dialogue]</b></details>
+<blockquote><b>VICONIA:</b> ANSWER1AAAAAAA <b>[end dialogue]</b></details>
 
 <details><summary><b>REPLY1AAAAAB</b></summary>
-<b>VICONIA:</b> ANSWER1AAAAAB <b>[end dialogue]</b></details></details>
+<blockquote><b>VICONIA:</b> ANSWER1AAAAAB <b>[end dialogue]</b></details></details>
 <details><summary><b>REPLY1AAAAB</b></summary>
-<b>VICONIA:</b> ANSWER1AAAAB <b>[end dialogue]</b></details></details></details>
+<blockquote><b>VICONIA:</b> ANSWER1AAAAB <b>[end dialogue]</b></details></details></details>
 <details><summary><b>REPLY1AAAB</b></summary>
-<b>VICONIA:</b> ANSWER1AAAB <b>[end dialogue]</b></details></details>
+<blockquote><b>VICONIA:</b> ANSWER1AAAB <b>[end dialogue]</b></details></details>
 <details><summary><b>REPLY1AAB</b></summary>
-<b>VICONIA:</b> ANSWER1AAB <b>[end dialogue]</b></details></blockquote></details>
+<blockquote><b>VICONIA:</b> ANSWER1AAB <b>[end dialogue]</b></details></blockquote></details>
 <details><summary><b>REPLY1AB</b></summary>
-<b>VICONIA:</b> ANSWER1AB <b>[end dialogue]</b></details></details>
+<blockquote><b>VICONIA:</b> ANSWER1AB <b>[end dialogue]</b></details></details>
 <details><summary><b>REPLY1B</b></summary>
-<b>VICONIA:</b> ANSWER1B <b>[end dialogue]</b></details></blockquote></details>
+<blockquote><b>VICONIA:</b> ANSWER1B <b>[end dialogue]</b></details></blockquote></details>
 <details><summary><b>REPLY2</b></summary>
-<b>VICONIA:</b> ANSWER2 <b>[end dialogue; romance broken, stays in party]</b></details></blockquote></details>
+<blockquote><b>VICONIA:</b> ANSWER2 <b>[end dialogue; romance broken, stays in party]</b></details></blockquote></details>
 
 <p align=right><a href=https://github.com/Otherwisely/BG2-Romance-Expanded/wiki/Viconia-Romance-Transcript-(Unmodded-SOA)#top>back to top</a></p>
 
@@ -748,49 +737,693 @@ REPLY1AAAAA2</b></summary>
 <blockquote><b>VICONIA:</b> ANSWER1AAA
 <details><summary><b>ANSWER1AAAA</b></summary>
 <blockquote><b>VICONIA:</b> ANSWER1AAAA
-<details><summary><b>REPLY1AAAAA <i>(or)</i> <br>
-REPLY1AAAAA2</b></summary>
+<details><summary><b>REPLY1AAAAA</summary>
 <blockquote><b>VICONIA:</b> ANSWER1AAAAA
 <details><summary><b>REPLY1AAAAAA</b></summary>
 <blockquote><b>VICONIA:</b> ANSWER1AAAAAA
 <details><summary><b>REPLY1AAAAAAA</b></summary>
-<b>VICONIA:</b> ANSWER1AAAAAAA <b>[end dialogue]</b></details>
+<blockquote><b>VICONIA:</b> ANSWER1AAAAAAA <b>[end dialogue]</b></details>
 
 <details><summary><b>REPLY1AAAAAB</b></summary>
-<b>VICONIA:</b> ANSWER1AAAAAB <b>[end dialogue]</b></details></details>
+<blockquote><b>VICONIA:</b> ANSWER1AAAAAB <b>[end dialogue]</b></details></details>
 <details><summary><b>REPLY1AAAAB</b></summary>
-<b>VICONIA:</b> ANSWER1AAAAB <b>[end dialogue]</b></details></details></details>
+<blockquote><b>VICONIA:</b> ANSWER1AAAAB <b>[end dialogue]</b></details></details></details>
 <details><summary><b>REPLY1AAAB</b></summary>
-<b>VICONIA:</b> ANSWER1AAAB <b>[end dialogue]</b></details></details>
+<blockquote><b>VICONIA:</b> ANSWER1AAAB <b>[end dialogue]</b></details></details>
 <details><summary><b>REPLY1AAB</b></summary>
-<b>VICONIA:</b> ANSWER1AAB <b>[end dialogue]</b></details></blockquote></details>
+<blockquote><b>VICONIA:</b> ANSWER1AAB <b>[end dialogue]</b></details></blockquote></details>
 <details><summary><b>REPLY1AB</b></summary>
-<b>VICONIA:</b> ANSWER1AB <b>[end dialogue]</b></details></details>
+<blockquote><b>VICONIA:</b> ANSWER1AB <b>[end dialogue]</b></details></details>
 <details><summary><b>REPLY1B</b></summary>
-<b>VICONIA:</b> ANSWER1B <b>[end dialogue]</b></details></blockquote></details>
+<blockquote><b>VICONIA:</b> ANSWER1B <b>[end dialogue]</b></details></blockquote></details>
 <details><summary><b>REPLY2</b></summary>
-<b>VICONIA:</b> ANSWER2 <b>[end dialogue; romance broken, stays in party]</b></details></blockquote></details>
+<blockquote><b>VICONIA:</b> ANSWER2 <b>[end dialogue; romance broken, stays in party]</b></details></blockquote></details>
 
 <p align=right><a href=https://github.com/Otherwisely/BG2-Romance-Expanded/wiki/Viconia-Romance-Transcript-(Unmodded-SOA)#top>back to top</a></p>
 
 ## LT41
+<b>VICONIA:</b> ROOT <kbd>AUDIO</kbd>
+
+<details><summary><b>REPLY1</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1
+<details><summary><b>REPLY1A</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1A
+<details><summary><b>REPLY1AA</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AA
+<details><summary><b>REPLY1AAA</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AAA
+<details><summary><b>ANSWER1AAAA</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AAAA
+<details><summary><b>REPLY1AAAAA</summary>
+<blockquote><b>VICONIA:</b> ANSWER1AAAAA
+<details><summary><b>REPLY1AAAAAA</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AAAAAA
+<details><summary><b>REPLY1AAAAAAA</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AAAAAAA <b>[end dialogue]</b></details>
+
+<details><summary><b>REPLY1AAAAAB</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AAAAAB <b>[end dialogue]</b></details></details>
+<details><summary><b>REPLY1AAAAB</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AAAAB <b>[end dialogue]</b></details></details></details>
+<details><summary><b>REPLY1AAAB</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AAAB <b>[end dialogue]</b></details></details>
+<details><summary><b>REPLY1AAB</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AAB <b>[end dialogue]</b></details></blockquote></details>
+<details><summary><b>REPLY1AB</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AB <b>[end dialogue]</b></details></details>
+<details><summary><b>REPLY1B</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1B <b>[end dialogue]</b></details></blockquote></details>
+<details><summary><b>REPLY2</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER2 <b>[end dialogue; romance broken, stays in party]</b></details></blockquote></details>
+
+<p align=right><a href=https://github.com/Otherwisely/BG2-Romance-Expanded/wiki/Viconia-Romance-Transcript-(Unmodded-SOA)#top>back to top</a></p>
+
 ## LT43
+<b>VICONIA:</b> ROOT <kbd>AUDIO</kbd>
+
+<details><summary><b>REPLY1</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1
+<details><summary><b>REPLY1A</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1A
+<details><summary><b>REPLY1AA</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AA
+<details><summary><b>REPLY1AAA</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AAA
+<details><summary><b>ANSWER1AAAA</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AAAA
+<details><summary><b>REPLY1AAAAA</summary>
+<blockquote><b>VICONIA:</b> ANSWER1AAAAA
+<details><summary><b>REPLY1AAAAAA</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AAAAAA
+<details><summary><b>REPLY1AAAAAAA</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AAAAAAA <b>[end dialogue]</b></details>
+
+<details><summary><b>REPLY1AAAAAB</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AAAAAB <b>[end dialogue]</b></details></details>
+<details><summary><b>REPLY1AAAAB</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AAAAB <b>[end dialogue]</b></details></details></details>
+<details><summary><b>REPLY1AAAB</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AAAB <b>[end dialogue]</b></details></details>
+<details><summary><b>REPLY1AAB</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AAB <b>[end dialogue]</b></details></blockquote></details>
+<details><summary><b>REPLY1AB</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AB <b>[end dialogue]</b></details></details>
+<details><summary><b>REPLY1B</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1B <b>[end dialogue]</b></details></blockquote></details>
+<details><summary><b>REPLY2</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER2 <b>[end dialogue; romance broken, stays in party]</b></details></blockquote></details>
+
+<p align=right><a href=https://github.com/Otherwisely/BG2-Romance-Expanded/wiki/Viconia-Romance-Transcript-(Unmodded-SOA)#top>back to top</a></p>
+
 ## LT45
+<b>VICONIA:</b> ROOT <kbd>AUDIO</kbd>
+
+<details><summary><b>REPLY1</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1
+<details><summary><b>REPLY1A</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1A
+<details><summary><b>REPLY1AA</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AA
+<details><summary><b>REPLY1AAA</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AAA
+<details><summary><b>ANSWER1AAAA</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AAAA
+<details><summary><b>REPLY1AAAAA</summary>
+<blockquote><b>VICONIA:</b> ANSWER1AAAAA
+<details><summary><b>REPLY1AAAAAA</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AAAAAA
+<details><summary><b>REPLY1AAAAAAA</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AAAAAAA <b>[end dialogue]</b></details>
+
+<details><summary><b>REPLY1AAAAAB</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AAAAAB <b>[end dialogue]</b></details></details>
+<details><summary><b>REPLY1AAAAB</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AAAAB <b>[end dialogue]</b></details></details></details>
+<details><summary><b>REPLY1AAAB</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AAAB <b>[end dialogue]</b></details></details>
+<details><summary><b>REPLY1AAB</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AAB <b>[end dialogue]</b></details></blockquote></details>
+<details><summary><b>REPLY1AB</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AB <b>[end dialogue]</b></details></details>
+<details><summary><b>REPLY1B</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1B <b>[end dialogue]</b></details></blockquote></details>
+<details><summary><b>REPLY2</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER2 <b>[end dialogue; romance broken, stays in party]</b></details></blockquote></details>
+
+<p align=right><a href=https://github.com/Otherwisely/BG2-Romance-Expanded/wiki/Viconia-Romance-Transcript-(Unmodded-SOA)#top>back to top</a></p>
+
 ## LT47
+<b>VICONIA:</b> ROOT <kbd>AUDIO</kbd>
+
+<details><summary><b>REPLY1</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1
+<details><summary><b>REPLY1A</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1A
+<details><summary><b>REPLY1AA</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AA
+<details><summary><b>REPLY1AAA</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AAA
+<details><summary><b>ANSWER1AAAA</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AAAA
+<details><summary><b>REPLY1AAAAA</summary>
+<blockquote><b>VICONIA:</b> ANSWER1AAAAA
+<details><summary><b>REPLY1AAAAAA</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AAAAAA
+<details><summary><b>REPLY1AAAAAAA</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AAAAAAA <b>[end dialogue]</b></details>
+
+<details><summary><b>REPLY1AAAAAB</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AAAAAB <b>[end dialogue]</b></details></details>
+<details><summary><b>REPLY1AAAAB</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AAAAB <b>[end dialogue]</b></details></details></details>
+<details><summary><b>REPLY1AAAB</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AAAB <b>[end dialogue]</b></details></details>
+<details><summary><b>REPLY1AAB</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AAB <b>[end dialogue]</b></details></blockquote></details>
+<details><summary><b>REPLY1AB</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AB <b>[end dialogue]</b></details></details>
+<details><summary><b>REPLY1B</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1B <b>[end dialogue]</b></details></blockquote></details>
+<details><summary><b>REPLY2</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER2 <b>[end dialogue; romance broken, stays in party]</b></details></blockquote></details>
+
+<p align=right><a href=https://github.com/Otherwisely/BG2-Romance-Expanded/wiki/Viconia-Romance-Transcript-(Unmodded-SOA)#top>back to top</a></p>
+
 ## LT49
+<b>VICONIA:</b> ROOT <kbd>AUDIO</kbd>
+
+<details><summary><b>REPLY1</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1
+<details><summary><b>REPLY1A</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1A
+<details><summary><b>REPLY1AA</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AA
+<details><summary><b>REPLY1AAA</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AAA
+<details><summary><b>ANSWER1AAAA</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AAAA
+<details><summary><b>REPLY1AAAAA</summary>
+<blockquote><b>VICONIA:</b> ANSWER1AAAAA
+<details><summary><b>REPLY1AAAAAA</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AAAAAA
+<details><summary><b>REPLY1AAAAAAA</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AAAAAAA <b>[end dialogue]</b></details>
+
+<details><summary><b>REPLY1AAAAAB</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AAAAAB <b>[end dialogue]</b></details></details>
+<details><summary><b>REPLY1AAAAB</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AAAAB <b>[end dialogue]</b></details></details></details>
+<details><summary><b>REPLY1AAAB</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AAAB <b>[end dialogue]</b></details></details>
+<details><summary><b>REPLY1AAB</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AAB <b>[end dialogue]</b></details></blockquote></details>
+<details><summary><b>REPLY1AB</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AB <b>[end dialogue]</b></details></details>
+<details><summary><b>REPLY1B</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1B <b>[end dialogue]</b></details></blockquote></details>
+<details><summary><b>REPLY2</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER2 <b>[end dialogue; romance broken, stays in party]</b></details></blockquote></details>
+
+<p align=right><a href=https://github.com/Otherwisely/BG2-Romance-Expanded/wiki/Viconia-Romance-Transcript-(Unmodded-SOA)#top>back to top</a></p>
+
 ## LT51
-## LT53
-## LT55
+<b>VICONIA:</b> ROOT <kbd>AUDIO</kbd>
+
+<details><summary><b>REPLY1</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1
+<details><summary><b>REPLY1A</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1A
+<details><summary><b>REPLY1AA</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AA
+<details><summary><b>REPLY1AAA</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AAA
+<details><summary><b>ANSWER1AAAA</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AAAA
+<details><summary><b>REPLY1AAAAA</summary>
+<blockquote><b>VICONIA:</b> ANSWER1AAAAA
+<details><summary><b>REPLY1AAAAAA</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AAAAAA
+<details><summary><b>REPLY1AAAAAAA</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AAAAAAA <b>[end dialogue]</b></details>
+
+<details><summary><b>REPLY1AAAAAB</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AAAAAB <b>[end dialogue]</b></details></details>
+<details><summary><b>REPLY1AAAAB</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AAAAB <b>[end dialogue]</b></details></details></details>
+<details><summary><b>REPLY1AAAB</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AAAB <b>[end dialogue]</b></details></details>
+<details><summary><b>REPLY1AAB</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AAB <b>[end dialogue]</b></details></blockquote></details>
+<details><summary><b>REPLY1AB</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AB <b>[end dialogue]</b></details></details>
+<details><summary><b>REPLY1B</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1B <b>[end dialogue]</b></details></blockquote></details>
+<details><summary><b>REPLY2</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER2 <b>[end dialogue; romance broken, stays in party]</b></details></blockquote></details>
+
+<p align=right><a href=https://github.com/Otherwisely/BG2-Romance-Expanded/wiki/Viconia-Romance-Transcript-(Unmodded-SOA)#top>back to top</a></p>
+
+## LT53<b>VICONIA:</b> ROOT <kbd>AUDIO</kbd>
+
+<details><summary><b>REPLY1</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1
+<details><summary><b>REPLY1A</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1A
+<details><summary><b>REPLY1AA</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AA
+<details><summary><b>REPLY1AAA</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AAA
+<details><summary><b>ANSWER1AAAA</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AAAA
+<details><summary><b>REPLY1AAAAA</summary>
+<blockquote><b>VICONIA:</b> ANSWER1AAAAA
+<details><summary><b>REPLY1AAAAAA</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AAAAAA
+<details><summary><b>REPLY1AAAAAAA</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AAAAAAA <b>[end dialogue]</b></details>
+
+<details><summary><b>REPLY1AAAAAB</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AAAAAB <b>[end dialogue]</b></details></details>
+<details><summary><b>REPLY1AAAAB</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AAAAB <b>[end dialogue]</b></details></details></details>
+<details><summary><b>REPLY1AAAB</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AAAB <b>[end dialogue]</b></details></details>
+<details><summary><b>REPLY1AAB</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AAB <b>[end dialogue]</b></details></blockquote></details>
+<details><summary><b>REPLY1AB</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AB <b>[end dialogue]</b></details></details>
+<details><summary><b>REPLY1B</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1B <b>[end dialogue]</b></details></blockquote></details>
+<details><summary><b>REPLY2</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER2 <b>[end dialogue; romance broken, stays in party]</b></details></blockquote></details>
+
+<p align=right><a href=https://github.com/Otherwisely/BG2-Romance-Expanded/wiki/Viconia-Romance-Transcript-(Unmodded-SOA)#top>back to top</a></p>
+
+## LT55<b>VICONIA:</b> ROOT <kbd>AUDIO</kbd>
+
+<details><summary><b>REPLY1</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1
+<details><summary><b>REPLY1A</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1A
+<details><summary><b>REPLY1AA</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AA
+<details><summary><b>REPLY1AAA</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AAA
+<details><summary><b>ANSWER1AAAA</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AAAA
+<details><summary><b>REPLY1AAAAA</summary>
+<blockquote><b>VICONIA:</b> ANSWER1AAAAA
+<details><summary><b>REPLY1AAAAAA</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AAAAAA
+<details><summary><b>REPLY1AAAAAAA</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AAAAAAA <b>[end dialogue]</b></details>
+
+<details><summary><b>REPLY1AAAAAB</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AAAAAB <b>[end dialogue]</b></details></details>
+<details><summary><b>REPLY1AAAAB</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AAAAB <b>[end dialogue]</b></details></details></details>
+<details><summary><b>REPLY1AAAB</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AAAB <b>[end dialogue]</b></details></details>
+<details><summary><b>REPLY1AAB</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AAB <b>[end dialogue]</b></details></blockquote></details>
+<details><summary><b>REPLY1AB</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AB <b>[end dialogue]</b></details></details>
+<details><summary><b>REPLY1B</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1B <b>[end dialogue]</b></details></blockquote></details>
+<details><summary><b>REPLY2</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER2 <b>[end dialogue; romance broken, stays in party]</b></details></blockquote></details>
+
+<p align=right><a href=https://github.com/Otherwisely/BG2-Romance-Expanded/wiki/Viconia-Romance-Transcript-(Unmodded-SOA)#top>back to top</a></p>
+
 ## LT57
+<b>VICONIA:</b> ROOT <kbd>AUDIO</kbd>
+
+<details><summary><b>REPLY1</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1
+<details><summary><b>REPLY1A</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1A
+<details><summary><b>REPLY1AA</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AA
+<details><summary><b>REPLY1AAA</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AAA
+<details><summary><b>ANSWER1AAAA</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AAAA
+<details><summary><b>REPLY1AAAAA</summary>
+<blockquote><b>VICONIA:</b> ANSWER1AAAAA
+<details><summary><b>REPLY1AAAAAA</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AAAAAA
+<details><summary><b>REPLY1AAAAAAA</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AAAAAAA <b>[end dialogue]</b></details>
+
+<details><summary><b>REPLY1AAAAAB</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AAAAAB <b>[end dialogue]</b></details></details>
+<details><summary><b>REPLY1AAAAB</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AAAAB <b>[end dialogue]</b></details></details></details>
+<details><summary><b>REPLY1AAAB</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AAAB <b>[end dialogue]</b></details></details>
+<details><summary><b>REPLY1AAB</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AAB <b>[end dialogue]</b></details></blockquote></details>
+<details><summary><b>REPLY1AB</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AB <b>[end dialogue]</b></details></details>
+<details><summary><b>REPLY1B</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1B <b>[end dialogue]</b></details></blockquote></details>
+<details><summary><b>REPLY2</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER2 <b>[end dialogue; romance broken, stays in party]</b></details></blockquote></details>
+
+<p align=right><a href=https://github.com/Otherwisely/BG2-Romance-Expanded/wiki/Viconia-Romance-Transcript-(Unmodded-SOA)#top>back to top</a></p>
+
 ## LT59
+<b>VICONIA:</b> ROOT <kbd>AUDIO</kbd>
+
+<details><summary><b>REPLY1</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1
+<details><summary><b>REPLY1A</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1A
+<details><summary><b>REPLY1AA</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AA
+<details><summary><b>REPLY1AAA</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AAA
+<details><summary><b>ANSWER1AAAA</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AAAA
+<details><summary><b>REPLY1AAAAA</summary>
+<blockquote><b>VICONIA:</b> ANSWER1AAAAA
+<details><summary><b>REPLY1AAAAAA</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AAAAAA
+<details><summary><b>REPLY1AAAAAAA</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AAAAAAA <b>[end dialogue]</b></details>
+
+<details><summary><b>REPLY1AAAAAB</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AAAAAB <b>[end dialogue]</b></details></details>
+<details><summary><b>REPLY1AAAAB</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AAAAB <b>[end dialogue]</b></details></details></details>
+<details><summary><b>REPLY1AAAB</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AAAB <b>[end dialogue]</b></details></details>
+<details><summary><b>REPLY1AAB</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AAB <b>[end dialogue]</b></details></blockquote></details>
+<details><summary><b>REPLY1AB</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AB <b>[end dialogue]</b></details></details>
+<details><summary><b>REPLY1B</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1B <b>[end dialogue]</b></details></blockquote></details>
+<details><summary><b>REPLY2</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER2 <b>[end dialogue; romance broken, stays in party]</b></details></blockquote></details>
+
+<p align=right><a href=https://github.com/Otherwisely/BG2-Romance-Expanded/wiki/Viconia-Romance-Transcript-(Unmodded-SOA)#top>back to top</a></p>
+
 ## LT61
+<b>VICONIA:</b> ROOT <kbd>AUDIO</kbd>
+
+<details><summary><b>REPLY1</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1
+<details><summary><b>REPLY1A</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1A
+<details><summary><b>REPLY1AA</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AA
+<details><summary><b>REPLY1AAA</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AAA
+<details><summary><b>ANSWER1AAAA</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AAAA
+<details><summary><b>REPLY1AAAAA</summary>
+<blockquote><b>VICONIA:</b> ANSWER1AAAAA
+<details><summary><b>REPLY1AAAAAA</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AAAAAA
+<details><summary><b>REPLY1AAAAAAA</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AAAAAAA <b>[end dialogue]</b></details>
+
+<details><summary><b>REPLY1AAAAAB</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AAAAAB <b>[end dialogue]</b></details></details>
+<details><summary><b>REPLY1AAAAB</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AAAAB <b>[end dialogue]</b></details></details></details>
+<details><summary><b>REPLY1AAAB</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AAAB <b>[end dialogue]</b></details></details>
+<details><summary><b>REPLY1AAB</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AAB <b>[end dialogue]</b></details></blockquote></details>
+<details><summary><b>REPLY1AB</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AB <b>[end dialogue]</b></details></details>
+<details><summary><b>REPLY1B</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1B <b>[end dialogue]</b></details></blockquote></details>
+<details><summary><b>REPLY2</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER2 <b>[end dialogue; romance broken, stays in party]</b></details></blockquote></details>
+
+<p align=right><a href=https://github.com/Otherwisely/BG2-Romance-Expanded/wiki/Viconia-Romance-Transcript-(Unmodded-SOA)#top>back to top</a></p>
+
 ## LT63
+<b>VICONIA:</b> ROOT <kbd>AUDIO</kbd>
+
+<details><summary><b>REPLY1</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1
+<details><summary><b>REPLY1A</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1A
+<details><summary><b>REPLY1AA</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AA
+<details><summary><b>REPLY1AAA</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AAA
+<details><summary><b>ANSWER1AAAA</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AAAA
+<details><summary><b>REPLY1AAAAA</summary>
+<blockquote><b>VICONIA:</b> ANSWER1AAAAA
+<details><summary><b>REPLY1AAAAAA</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AAAAAA
+<details><summary><b>REPLY1AAAAAAA</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AAAAAAA <b>[end dialogue]</b></details>
+
+<details><summary><b>REPLY1AAAAAB</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AAAAAB <b>[end dialogue]</b></details></details>
+<details><summary><b>REPLY1AAAAB</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AAAAB <b>[end dialogue]</b></details></details></details>
+<details><summary><b>REPLY1AAAB</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AAAB <b>[end dialogue]</b></details></details>
+<details><summary><b>REPLY1AAB</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AAB <b>[end dialogue]</b></details></blockquote></details>
+<details><summary><b>REPLY1AB</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AB <b>[end dialogue]</b></details></details>
+<details><summary><b>REPLY1B</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1B <b>[end dialogue]</b></details></blockquote></details>
+<details><summary><b>REPLY2</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER2 <b>[end dialogue; romance broken, stays in party]</b></details></blockquote></details>
+
+<p align=right><a href=https://github.com/Otherwisely/BG2-Romance-Expanded/wiki/Viconia-Romance-Transcript-(Unmodded-SOA)#top>back to top</a></p>
+
 ## LT65
+<b>VICONIA:</b> ROOT <kbd>AUDIO</kbd>
+
+<details><summary><b>REPLY1</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1
+<details><summary><b>REPLY1A</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1A
+<details><summary><b>REPLY1AA</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AA
+<details><summary><b>REPLY1AAA</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AAA
+<details><summary><b>ANSWER1AAAA</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AAAA
+<details><summary><b>REPLY1AAAAA</summary>
+<blockquote><b>VICONIA:</b> ANSWER1AAAAA
+<details><summary><b>REPLY1AAAAAA</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AAAAAA
+<details><summary><b>REPLY1AAAAAAA</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AAAAAAA <b>[end dialogue]</b></details>
+
+<details><summary><b>REPLY1AAAAAB</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AAAAAB <b>[end dialogue]</b></details></details>
+<details><summary><b>REPLY1AAAAB</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AAAAB <b>[end dialogue]</b></details></details></details>
+<details><summary><b>REPLY1AAAB</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AAAB <b>[end dialogue]</b></details></details>
+<details><summary><b>REPLY1AAB</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AAB <b>[end dialogue]</b></details></blockquote></details>
+<details><summary><b>REPLY1AB</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AB <b>[end dialogue]</b></details></details>
+<details><summary><b>REPLY1B</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1B <b>[end dialogue]</b></details></blockquote></details>
+<details><summary><b>REPLY2</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER2 <b>[end dialogue; romance broken, stays in party]</b></details></blockquote></details>
+
+<p align=right><a href=https://github.com/Otherwisely/BG2-Romance-Expanded/wiki/Viconia-Romance-Transcript-(Unmodded-SOA)#top>back to top</a></p>
+
 ## LT67
+<b>VICONIA:</b> ROOT <kbd>AUDIO</kbd>
+
+<details><summary><b>REPLY1</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1
+<details><summary><b>REPLY1A</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1A
+<details><summary><b>REPLY1AA</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AA
+<details><summary><b>REPLY1AAA</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AAA
+<details><summary><b>ANSWER1AAAA</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AAAA
+<details><summary><b>REPLY1AAAAA</summary>
+<blockquote><b>VICONIA:</b> ANSWER1AAAAA
+<details><summary><b>REPLY1AAAAAA</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AAAAAA
+<details><summary><b>REPLY1AAAAAAA</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AAAAAAA <b>[end dialogue]</b></details>
+
+<details><summary><b>REPLY1AAAAAB</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AAAAAB <b>[end dialogue]</b></details></details>
+<details><summary><b>REPLY1AAAAB</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AAAAB <b>[end dialogue]</b></details></details></details>
+<details><summary><b>REPLY1AAAB</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AAAB <b>[end dialogue]</b></details></details>
+<details><summary><b>REPLY1AAB</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AAB <b>[end dialogue]</b></details></blockquote></details>
+<details><summary><b>REPLY1AB</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AB <b>[end dialogue]</b></details></details>
+<details><summary><b>REPLY1B</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1B <b>[end dialogue]</b></details></blockquote></details>
+<details><summary><b>REPLY2</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER2 <b>[end dialogue; romance broken, stays in party]</b></details></blockquote></details>
+
+<p align=right><a href=https://github.com/Otherwisely/BG2-Romance-Expanded/wiki/Viconia-Romance-Transcript-(Unmodded-SOA)#top>back to top</a></p>
+
 ## LT69
+<b>VICONIA:</b> ROOT <kbd>AUDIO</kbd>
+
+<details><summary><b>REPLY1</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1
+<details><summary><b>REPLY1A</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1A
+<details><summary><b>REPLY1AA</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AA
+<details><summary><b>REPLY1AAA</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AAA
+<details><summary><b>ANSWER1AAAA</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AAAA
+<details><summary><b>REPLY1AAAAA</summary>
+<blockquote><b>VICONIA:</b> ANSWER1AAAAA
+<details><summary><b>REPLY1AAAAAA</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AAAAAA
+<details><summary><b>REPLY1AAAAAAA</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AAAAAAA <b>[end dialogue]</b></details>
+
+<details><summary><b>REPLY1AAAAAB</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AAAAAB <b>[end dialogue]</b></details></details>
+<details><summary><b>REPLY1AAAAB</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AAAAB <b>[end dialogue]</b></details></details></details>
+<details><summary><b>REPLY1AAAB</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AAAB <b>[end dialogue]</b></details></details>
+<details><summary><b>REPLY1AAB</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AAB <b>[end dialogue]</b></details></blockquote></details>
+<details><summary><b>REPLY1AB</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AB <b>[end dialogue]</b></details></details>
+<details><summary><b>REPLY1B</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1B <b>[end dialogue]</b></details></blockquote></details>
+<details><summary><b>REPLY2</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER2 <b>[end dialogue; romance broken, stays in party]</b></details></blockquote></details>
+
+<p align=right><a href=https://github.com/Otherwisely/BG2-Romance-Expanded/wiki/Viconia-Romance-Transcript-(Unmodded-SOA)#top>back to top</a></p>
+
 ## LT71
+<b>VICONIA:</b> ROOT <kbd>AUDIO</kbd>
+
+<details><summary><b>REPLY1</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1
+<details><summary><b>REPLY1A</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1A
+<details><summary><b>REPLY1AA</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AA
+<details><summary><b>REPLY1AAA</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AAA
+<details><summary><b>ANSWER1AAAA</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AAAA
+<details><summary><b>REPLY1AAAAA</summary>
+<blockquote><b>VICONIA:</b> ANSWER1AAAAA
+<details><summary><b>REPLY1AAAAAA</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AAAAAA
+<details><summary><b>REPLY1AAAAAAA</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AAAAAAA <b>[end dialogue]</b></details>
+
+<details><summary><b>REPLY1AAAAAB</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AAAAAB <b>[end dialogue]</b></details></details>
+<details><summary><b>REPLY1AAAAB</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AAAAB <b>[end dialogue]</b></details></details></details>
+<details><summary><b>REPLY1AAAB</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AAAB <b>[end dialogue]</b></details></details>
+<details><summary><b>REPLY1AAB</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AAB <b>[end dialogue]</b></details></blockquote></details>
+<details><summary><b>REPLY1AB</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AB <b>[end dialogue]</b></details></details>
+<details><summary><b>REPLY1B</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1B <b>[end dialogue]</b></details></blockquote></details>
+<details><summary><b>REPLY2</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER2 <b>[end dialogue; romance broken, stays in party]</b></details></blockquote></details>
+
+<p align=right><a href=https://github.com/Otherwisely/BG2-Romance-Expanded/wiki/Viconia-Romance-Transcript-(Unmodded-SOA)#top>back to top</a></p>
+
 ## LT73
+<b>VICONIA:</b> ROOT <kbd>AUDIO</kbd>
+
+<details><summary><b>REPLY1</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1
+<details><summary><b>REPLY1A</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1A
+<details><summary><b>REPLY1AA</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AA
+<details><summary><b>REPLY1AAA</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AAA
+<details><summary><b>ANSWER1AAAA</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AAAA
+<details><summary><b>REPLY1AAAAA</summary>
+<blockquote><b>VICONIA:</b> ANSWER1AAAAA
+<details><summary><b>REPLY1AAAAAA</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AAAAAA
+<details><summary><b>REPLY1AAAAAAA</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AAAAAAA <b>[end dialogue]</b></details>
+
+<details><summary><b>REPLY1AAAAAB</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AAAAAB <b>[end dialogue]</b></details></details>
+<details><summary><b>REPLY1AAAAB</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AAAAB <b>[end dialogue]</b></details></details></details>
+<details><summary><b>REPLY1AAAB</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AAAB <b>[end dialogue]</b></details></details>
+<details><summary><b>REPLY1AAB</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AAB <b>[end dialogue]</b></details></blockquote></details>
+<details><summary><b>REPLY1AB</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AB <b>[end dialogue]</b></details></details>
+<details><summary><b>REPLY1B</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1B <b>[end dialogue]</b></details></blockquote></details>
+<details><summary><b>REPLY2</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER2 <b>[end dialogue; romance broken, stays in party]</b></details></blockquote></details>
+
+<p align=right><a href=https://github.com/Otherwisely/BG2-Romance-Expanded/wiki/Viconia-Romance-Transcript-(Unmodded-SOA)#top>back to top</a></p>
+
 ## LT75
+<b>VICONIA:</b> ROOT <kbd>AUDIO</kbd>
+
+<details><summary><b>REPLY1</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1
+<details><summary><b>REPLY1A</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1A
+<details><summary><b>REPLY1AA</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AA
+<details><summary><b>REPLY1AAA</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AAA
+<details><summary><b>ANSWER1AAAA</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AAAA
+<details><summary><b>REPLY1AAAAA</summary>
+<blockquote><b>VICONIA:</b> ANSWER1AAAAA
+<details><summary><b>REPLY1AAAAAA</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AAAAAA
+<details><summary><b>REPLY1AAAAAAA</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AAAAAAA <b>[end dialogue]</b></details>
+
+<details><summary><b>REPLY1AAAAAB</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AAAAAB <b>[end dialogue]</b></details></details>
+<details><summary><b>REPLY1AAAAB</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AAAAB <b>[end dialogue]</b></details></details></details>
+<details><summary><b>REPLY1AAAB</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AAAB <b>[end dialogue]</b></details></details>
+<details><summary><b>REPLY1AAB</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AAB <b>[end dialogue]</b></details></blockquote></details>
+<details><summary><b>REPLY1AB</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AB <b>[end dialogue]</b></details></details>
+<details><summary><b>REPLY1B</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1B <b>[end dialogue]</b></details></blockquote></details>
+<details><summary><b>REPLY2</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER2 <b>[end dialogue; romance broken, stays in party]</b></details></blockquote></details>
+
+<p align=right><a href=https://github.com/Otherwisely/BG2-Romance-Expanded/wiki/Viconia-Romance-Transcript-(Unmodded-SOA)#top>back to top</a></p>
 
 # Events
 # Banters
