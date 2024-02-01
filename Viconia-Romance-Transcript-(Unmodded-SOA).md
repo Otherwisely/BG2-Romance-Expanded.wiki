@@ -282,9 +282,9 @@ VICONIA: Our long lives are static; we feel no urgency. Despite appearance, we b
 
 <b>AERIE:</b> I can't imagine what you think to accomplish. You think <code>CHARNAME</code> doesn't see the saliva dripping from your fangs? You're not worthy of him, Viconia.
 
-<b>VICONIA:</b> And I suppose a mewling kitten like yourself is? Do not make me laugh, wingless one. You are not even worthy of licking <code>CHARNAME<code>'s bootheel. 
+<b>VICONIA:</b> And I suppose a mewling kitten like yourself is? Do not make me laugh, wingless one. You are not even worthy of licking <code>CHARNAME</code>'s bootheel. 
 
-<b>AERIE:</b> M-maybe <code>CHARNAME</code> doesn't care for your lusts, drow. Evil like yours isn't seductive, it's just sick, and... and seeing you crawl all over <code>CHARNAME</code>> makes me retch. 
+<b>AERIE:</b> M-maybe <code>CHARNAME</code> doesn't care for your lusts, drow. Evil like yours isn't seductive, it's just sick, and... and seeing you crawl all over <code>CHARNAME</code> makes me retch. 
 
 <b>VICONIA:</b> It takes strength in a man to gain my attention, little fool. I am sure he has no interest in one who can barely pull herself together to utter a sentence. But do not take my word for it. What do you say, <code>CHARNAME</code>? Is there attraction this elf's constant whining? Maybe you find her helpless stuttering amusing? 
 
@@ -301,38 +301,19 @@ VICONIA: Our long lives are static; we feel no urgency. Despite appearance, we b
 <i>➥ Proceed to rest of the dialogue</i></details>
 </td></tr></table>
 
-<details><summary><b>REPLY1</b></summary>
-<blockquote><b>VICONIA:</b> ANSWER1
-<details><summary><b>REPLY1A</b></summary>
-<blockquote><b>VICONIA:</b> ANSWER1A
-<details><summary><b>REPLY1AA</b></summary>
-<blockquote><b>VICONIA:</b> ANSWER1AA
-<details><summary><b>REPLY1AAA</b></summary>
-<blockquote><b>VICONIA:</b> ANSWER1AAA
-<details><summary><b>ANSWER1AAAA</b></summary>
-<blockquote><b>VICONIA:</b> ANSWER1AAAA
-<details><summary><b>REPLY1AAAAA <i>(or)</i> <br>
-REPLY1AAAAA2</b></summary>
-<blockquote><b>VICONIA:</b> ANSWER1AAAAA
-<details><summary><b>REPLY1AAAAAA</b></summary>
-<blockquote><b>VICONIA:</b> ANSWER1AAAAAA
-<details><summary><b>REPLY1AAAAAAA</b></summary>
-<b>VICONIA:</b> ANSWER1AAAAAAA <b>[end dialogue]</b></details>
-
-<details><summary><b>REPLY1AAAAAB</b></summary>
-<b>VICONIA:</b> ANSWER1AAAAAB <b>[end dialogue]</b></details></details>
-<details><summary><b>REPLY1AAAAB</b></summary>
-<b>VICONIA:</b> ANSWER1AAAAB <b>[end dialogue]</b></details></details></details>
-<details><summary><b>REPLY1AAAB</b></summary>
-<b>VICONIA:</b> ANSWER1AAAB <b>[end dialogue]</b></details></details>
-<details><summary><b>REPLY1AAB</b></summary>
-<b>VICONIA:</b> ANSWER1AAB <b>[end dialogue]</b></details></blockquote></details>
-<details><summary><b>REPLY1AB</b></summary>
-<b>VICONIA:</b> ANSWER1AB <b>[end dialogue]</b></details></details>
-<details><summary><b>REPLY1B</b></summary>
-<b>VICONIA:</b> ANSWER1B <b>[end dialogue]</b></details></blockquote></details>
-<details><summary><b>REPLY2</b></summary>
-<b>VICONIA:</b> ANSWER2 <b>[end dialogue; romance broken, stays in party]</b></details></blockquote></details>
+<details><summary><b>You treat everyone else like dirt, why should I be any different? <i>(or)</i><br>
+⯈ Don't worry about it, Viconia.</b></summary>
+<blockquote><b>VICONIA:</b> Understand, <CHARNAME>, I have not been on the surface for all that long. Sometimes I forget that things here are different from the world I once knew.<br>
+<b>VICONIA:</b> I have toyed with your feelings unfairly, placing you down with the other males I have known... and you have not been like them. It was... wrong of me. 
+<details><summary><b>I am sick of you running hot and cold all the time. Just leave me alone and I'll be happy!</b></summary>
+<blockquote><b>VICONIA:</b> Limp coward, you... are not worthy of my concern. I shall remain silent then. I leave you to your dismal existence. <b>[end dialogue; romance broken, stays in party]</b></details>
+<details><summary><b>Eating crow again, eh? I could get to like this.</b></summary>
+<blockquote><b>VICONIA:</b> You sting me, but I shall let it pass. I enjoy seeing anger in you... it shows promise. We drow make few apologies for the way we are, and I make no promises. But before I retch out of pure disgust, let us just continue on our way. <b>[end dialogue]</b></details>
+<details><summary><b>I... guess it's understandable. Don't worry about it.</b></summary>
+<blockquote><b>VICONIA:</b> What, no hatred or righteous indignation? Such meekness is pathetic and weak, <CHARNAME>. If you showed anger, I would expect such and accept it. This... acceptance of yours is much more difficult to take. But I suppose I should be grateful for it. But before I retch out of pure disgust, let us just continue on our way. <b>[end dialogue]</b></blockquote></details>
+</blockquote></details>
+<details><summary><b>May have? Don't make me laugh. You're a bitch, plain and simple. Now get lost.</b></summary>
+<blockquote><b>VICONIA:</b> I try to apologize and you treat me thus? Limp coward, you... are not worthy of my concern. I shall remain silent then. I leave you to your dismal existence. <b>[end dialogue; romance broken, stays in party]</b></details></blockquote></details>
 
 <p align=right><a href=https://github.com/Otherwisely/BG2-Romance-Expanded/wiki/Viconia-Romance-Transcript-(Unmodded-SOA)#top>back to top</a></p>
 
