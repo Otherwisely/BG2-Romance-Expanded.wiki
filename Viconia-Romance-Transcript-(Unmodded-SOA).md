@@ -320,45 +320,44 @@ VICONIA: Name me one surface-dweller who has treated me with ANY civility!
 ## LT17
 <b>VICONIA:</b> Have I ever told you about how I survived when I first fled to the surface? <kbd>VICONI75</kbd>
 
-<details><summary><b>REPLY1</b></summary>
-<blockquote><b>VICONIA:</b> ANSWER1
-<details><summary><b>REPLY1A</b></summary>
-<blockquote><b>VICONIA:</b> ANSWER1A
-<details><summary><b>REPLY1AA</b></summary>
-<blockquote><b>VICONIA:</b> ANSWER1AA
-<details><summary><b>REPLY1AAA</b></summary>
-<blockquote><b>VICONIA:</b> ANSWER1AAA
-<details><summary><b>ANSWER1AAAA</b></summary>
-<blockquote><b>VICONIA:</b> ANSWER1AAAA
-<details><summary><b>REPLY1AAAAA</summary>
-<blockquote><b>VICONIA:</b> ANSWER1AAAAA
-<details><summary><b>REPLY1AAAAAA</b></summary>
-<blockquote><b>VICONIA:</b> ANSWER1AAAAAA
-<details><summary><b>REPLY1AAAAAAA</b></summary>
-<blockquote><b>VICONIA:</b> ANSWER1AAAAAAA <b>[end dialogue]</b></details>
-
-<details><summary><b>REPLY1AAAAAB</b></summary>
-<blockquote><b>VICONIA:</b> ANSWER1AAAAAB <b>[end dialogue]</b></details></details>
-<details><summary><b>REPLY1AAAAB</b></summary>
-<blockquote><b>VICONIA:</b> ANSWER1AAAAB <b>[end dialogue]</b></details></details></details>
-<details><summary><b>REPLY1AAAB</b></summary>
-<blockquote><b>VICONIA:</b> ANSWER1AAAB <b>[end dialogue]</b></details></details>
-<details><summary><b>REPLY1AAB</b></summary>
-<blockquote><b>VICONIA:</b> ANSWER1AAB <b>[end dialogue]</b></details></blockquote></details>
-<details><summary><b>REPLY1AB</b></summary>
-<blockquote><b>VICONIA:</b> ANSWER1AB <b>[end dialogue]</b></details></details>
-<details><summary><b>REPLY1B</b></summary>
-<blockquote><b>VICONIA:</b> ANSWER1B <b>[end dialogue]</b></details></blockquote></details>
-<details><summary><b>REPLY2</b></summary>
-<blockquote><b>VICONIA:</b> ANSWER2 <b>[end dialogue; romance broken, stays in party]</b></details></blockquote></details>
+<details><summary><b>No, you haven't.</b></summary>
+<blockquote><b>VICONIA:</b> It was difficult, if you can imagine. I knew only a few words of Common, and as I traveled I carefully avoided any contact with the surfacers.<br>
+<b>VICONIA:</b> The land was strange, and each day I huddled under the terrible open sky, sure that I would be pulled into the vastness of it if I but closed my eyes for an instant.<br>
+<b>VICONIA:</b> Lolth had abandoned me, and I was alone in a strange world. Those rivvin who saw me hounded me with abandon, and I fled to the forests.<br>
+<b>VICONIA:</b> There I was hunted by the darthiir... surface elves... and their honed hatred drove me further. I was sure I would perish, never to see the Underdark again. 
+<details><summary><b>What happened next?</b></summary>
+<blockquote><b>VICONIA:</b> A group of goln—you call them goblins—tried to seal my fate, but a human merchant came in his caravan, and his guards scattered them.<br>
+<b>VICONIA:</b> From a distance he had thought me a surface elf. Surprisingly, when he learned I was drow he offered shelter. It was a sanctuary while I learned the human tongue.<br>
+<b>VICONIA:</b> He was Calimshite, I believe. They are fond of slaves. The price for my safety was the favors I bestowed... erotic arts that the drow have honed for an eon.<br>
+<b>VICONIA:</b> Does it amuse you that I had to run my dark hands along his sweaty folds and tickle him artfully with my tongue; that he exerted himself wildly as I passionately bit his shoulder? 
+<details><summary><b>You are one sick, twisted bitch, Viconia. Get away from me. </b></summary>
+<blockquote><b>VICONIA:</b> I had heard manhood was available at a price; I am not surprised to find you copperless. Cower before my manner, if you must, <code>CHARNAME</code>... you disgust me. <b>[end dialogue; romance broken, stays in party]</b></details>
+<details><summary><b>That's horrible... I can't believe he made you do those things. <i>(or)</i><br>
+⯈ I suppose you did what you had to do.</b></summary>
+<blockquote><b>VICONIA:</b> Actually, I rather enjoyed it: he was quickly my pawn, and the caravan went as I wished. Alas, his heart gave out one night... the guards thought it murder and chased me away.<br>
+<b>VICONIA:</b> Oh, do not look at me in such a manner. Does your manhood wilt from talk of using drow knowledge of the erotic to survive in your world? Is it so terrible? 
+<details><summary><b>Not at all.</b></summary>
+<blockquote><b>VICONIA:</b> Good, I am pleased you have some sense... or is it that you wish to partake of the same pleasures? Is that what I see? *chuckle* Perhaps another time, jaluk... <b>[end dialogue]</b></blockquote></details>
+<details><summary><b>I think it's disgusting... but I suppose you had little choice.</b></summary>
+<blockquote><b>VICONIA:</b> Oh poor dear, to be assaulted by such a show of commanding erotic power. Does my drow beauty make you shrink away? You will not win my respect with cowardice, jaluk. <b>[end dialogue]</b></blockquote></details>
+<details><summary><b>Oh, get away from me, already. I tire of you ridiculous games. </b></summary>
+<blockquote><b>VICONIA:</b> I had heard manhood was available at a price; I am not surprised to find you copperless. Cower before my manner, if you must, <CHARNAME>... you disgust me. <b>[end dialogue; romance broken, stays in party]</b></details></blockquote></details></details>
+<details><summary><b>You've a flair for melodrama, Viconia. But I'm losing interest... tell it to someone else.</b></summary>
+<blockquote><b>VICONIA:</b> As you wish. <b>[end dialogue]</b></details></blockquote></details>
+<details><summary><b>I'm not interested in another one of your stories, Viconia.</b></summary>
+<blockquote><b>VICONIA:</b> Again I am brushed off by your moody silence. Set a signal fire then, to let me know when you are available for simple discourse. I wait with baited breath .<b>[end dialogue]</b></details></blockquote></details>
+<details><summary><b>Not now... Tell me some other time, perhaps.</b></summary>
+<blockquote><b>VICONIA:</b> As you wish. <b>[end dialogue]</b></details></blockquote></details>
 
 <p align=right><a href=https://github.com/Otherwisely/BG2-Romance-Expanded/wiki/Viconia-Romance-Transcript-(Unmodded-SOA)#top>back to top</a></p>
 
 ## LT19
-<b>VICONIA:</b> ROOT <kbd>AUDIO</kbd>
+<b>VICONIA:</b> Tell me... has there ever been anyone special to you? A thief of your heart? <kbd>VICONI76</kbd>
 
-<details><summary><b>REPLY1</b></summary>
-<blockquote><b>VICONIA:</b> ANSWER1
+<details><summary><b>If there were I certainly wouldn't tell you, Viconia.</b></summary>
+<blockquote><b>➥ Proceed to POSSIBILITY</b></blockquote></details>
+<details><summary><b>I don't know. Not so far there hasn't been.</b></summary>
+<blockquote><b>VICONIA:</b> Never a special one who awaited her hero's return? The idea has value. I myself hope to retire to a home that doesn't change by the day.
 <details><summary><b>REPLY1A</b></summary>
 <blockquote><b>VICONIA:</b> ANSWER1A
 <details><summary><b>REPLY1AA</b></summary>
@@ -386,8 +385,8 @@ VICONIA: Name me one surface-dweller who has treated me with ANY civility!
 <blockquote><b>VICONIA:</b> ANSWER1AB <b>[end dialogue]</b></details></details>
 <details><summary><b>REPLY1B</b></summary>
 <blockquote><b>VICONIA:</b> ANSWER1B <b>[end dialogue]</b></details></blockquote></details>
-<details><summary><b>REPLY2</b></summary>
-<blockquote><b>VICONIA:</b> ANSWER2 <b>[end dialogue; romance broken, stays in party]</b></details></blockquote></details>
+<details><summary><b>We don't have time to discuss this now.</b></summary>
+<blockquote><b>VICONIA:</b> What has made you so taciturn... or is this merely a challenge to overcome? I shall figure you out soon enough, and you shall suffer for these petty slights. <b>[end dialogue]</b></details></blockquote></details>
 
 <p align=right><a href=https://github.com/Otherwisely/BG2-Romance-Expanded/wiki/Viconia-Romance-Transcript-(Unmodded-SOA)#top>back to top</a></p>
 
