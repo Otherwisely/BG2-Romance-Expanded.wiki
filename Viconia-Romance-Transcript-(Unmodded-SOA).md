@@ -222,33 +222,33 @@ VICONIA: Name me one surface-dweller who has treated me with ANY civility!
 
 <details><summary><b>That is the type of man I am.</b></summary>
 <blockquote><b>VICONIA:</b> Yes, I have noticed the type of man that you are. Intense, determined, strong... all qualities that I have grown to like most in colnbluth exist in you.
-<details><summary>Does colnbluth mean outsiders? I thought you didn't like the qualities of any non-drow.</summary>
-<blockquote>VICONIA: True for the most part, but I look upon you and I see great drive and determination. This is something the elven folk do not possess.<br>
-VICONIA: Our long lives are static; we feel no urgency. Despite appearance, we become complacent. If the drow had your drive... it would be a Second Age of conquest.
-<details><summary>I'm so glad you approve.</summary>
-<blockquote>VICONIA: It is unfortunate that the good traits of most colnbluth are held in pale little lives no longer than a firefly's. Here and there they flicker, then sad death.
-<details><summary>There you go, being a bitch again.</summary>
-<blockquote>VICONIA: Speaking to you is like addressing the open air at times, iblith. If you wish to be moronic, then so be it. [end dialogue]</details>
-<details><summary>You could try a bit of humanity yourself, Viconia.</summary>
-<blockquote>VICONIA: Hah! Your sentiment is simple, the philosophy of a kitten. If I gazed into your ear, would I see aught but gelatinous and cowardly goo within? Laughable. [end dialogue]</details></details>
-<details><summary>That doesn't sound like any elves I know.</summary>
-<blockquote>VICONIA: I am no surface elf, despite similarity in my limber, ageless body. How about it, <CHARNAME>...? Do you see something in my own elven features that you like?
-<details><summary>I'm not going down this road again; forget it. <i>(or)</i><br>
-⯈ No, Viconia, I don't.</summary>
-<blockquote>VICONIA: You deny your fawning male urges, but I know where your god's blood flows, and I laugh at the flaccid path you force it to take. Be gone from my sight, coward. [end dialogue]</details>
+<details><summary><b>Does colnbluth mean outsiders? I thought you didn't like the qualities of any non-drow.</b></summary>
+<blockquote><b>VICONIA:</b> True for the most part, but I look upon you and I see great drive and determination. This is something the elven folk do not possess.<br>
+<b>VICONIA:</b> Our long lives are static; we feel no urgency. Despite appearance, we become complacent. If the drow had your drive... it would be a Second Age of conquest.
+<details><summary><b>I'm so glad you approve.</b></summary>
+<blockquote><b>VICONIA:</b> It is unfortunate that the good traits of most colnbluth are held in pale little lives no longer than a firefly's. Here and there they flicker, then sad death.
+<details><summary><b>There you go, being a bitch again.</b></summary>
+<blockquote><b>VICONIA:</b> Speaking to you is like addressing the open air at times, iblith. If you wish to be moronic, then so be it. <b>[end dialogue]</b></details>
+<details><summary><b>You could try a bit of humanity yourself, Viconia.</b></summary>
+<blockquote><b>VICONIA:</b> Hah! Your sentiment is simple, the philosophy of a kitten. If I gazed into your ear, would I see aught but gelatinous and cowardly goo within? Laughable. <b>[end dialogue]</b></details></details>
+<details><summary><b>That doesn't sound like any elves I know.</b></summary>
+<blockquote><b>VICONIA:</b> I am no surface elf, despite similarity in my limber, ageless body. How about it, <CHARNAME>...? Do you see something in my own elven features that you like?
+<details><summary><b>I'm not going down this road again; forget it. <i>(or)</i><br>
+⯈ No, Viconia, I don't.</b></summary>
+<blockquote><b>VICONIA:</b> You deny your fawning male urges, but I know where your god's blood flows, and I laugh at the flaccid path you force it to take. Be gone from my sight, coward. <b>[end dialogue]</b></details>
 <details><summary>Of course I do, Viconia. You're beautiful.</summary>
-<blockquote>VICONIA: A compliment I'll accept, though it comes from a fawning coward that too often recoils from his own nature. Be gone from my sight for now, iblith. [end dialogue]</details></details>
+<blockquote><b>VICONIA:</b> A compliment I'll accept, though it comes from a fawning coward that too often recoils from his own nature. Be gone from my sight for now, iblith. <b>[end dialogue]</b></details></details>
 <details><summary>Your meandering is beginning to grow tiresome, Viconia.</summary>
-<blockquote>VICONIA: Speaking to you is like addressing the open air at times, iblith. If you wish to be moronic, then so be it. [end dialogue]</blockquote></details></details>
-<details><summary>I don't know where you're going with this, but knock it off. I'm not interested.</summary>
-<blockquote>VICONIA: Well, if it is my "chatter" that bothers you, I shall leave you in quiet then, so you may exercise what little gray matter remains within your skull. [end dialogue]</details></details></blockquote></blockquote></blockquote></details></blockquote>
+<blockquote><b>VICONIA:</b> Speaking to you is like addressing the open air at times, iblith. If you wish to be moronic, then so be it. <b>[end dialogue]</b></blockquote></details></details>
+<details><summary><b>I don't know where you're going with this, but knock it off. I'm not interested.</b></summary>
+<blockquote><b>VICONIA:</b> Well, if it is my "chatter" that bothers you, I shall leave you in quiet then, so you may exercise what little gray matter remains within your skull. <b>[end dialogue]</b></details></details></blockquote></blockquote></blockquote></details></blockquote>
 
 ### VIRILITY
 <blockquote><b>VICONIA:</b> That is what I like to hear. Such words display your virility and stir my passions. I suddenly have fond images of a half-god's strong hand stroking my dark skin...
 <details><summary>If you like, I could make that fantasy of yours come true...</summary>
-<blockquote>VICONIA: Hah! A lowly jaluk? Touching me? You are but a s'lurppin wae, and I recoil from your male weakness. Watch how you address your betters in the future. [end dialogue]</blockquote></details>
+<blockquote><b>VICONIA:</b> Hah! A lowly jaluk? Touching me? You are but a s'lurppin wae, and I recoil from your male weakness. Watch how you address your betters in the future. <b>[end dialogue]</b></blockquote></details>
 <details><summary>Whatever, Viconia. Let's just get back to our traveling, shall we?</summary>
-<blockquote>VICONIA: You deny your fawning male urges, but I know where your god's blood flows, and I laugh at the flaccid path you force it to take. Be gone from my sight, coward. [end dialogue]</blockquote></details></details></blockquote>
+<blockquote><b>VICONIA:</b> You deny your fawning male urges, but I know where your god's blood flows, and I laugh at the flaccid path you force it to take. Be gone from my sight, coward. <b>[end dialogue]</b></blockquote></details></details></blockquote>
 
 <p align=right><a href=https://github.com/Otherwisely/BG2-Romance-Expanded/wiki/Viconia-Romance-Transcript-(Unmodded-SOA)#top>back to top</a></p>
 
@@ -318,7 +318,7 @@ VICONIA: Our long lives are static; we feel no urgency. Despite appearance, we b
 <p align=right><a href=https://github.com/Otherwisely/BG2-Romance-Expanded/wiki/Viconia-Romance-Transcript-(Unmodded-SOA)#top>back to top</a></p>
 
 ## LT17
-<b>VICONIA:</b> ROOT <kbd>AUDIO</kbd>
+<b>VICONIA:</b> Have I ever told you about how I survived when I first fled to the surface? <kbd>VICONI75</kbd>
 
 <details><summary><b>REPLY1</b></summary>
 <blockquote><b>VICONIA:</b> ANSWER1
