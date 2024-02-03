@@ -352,10 +352,10 @@ VICONIA: Name me one surface-dweller who has treated me with ANY civility!
 <p align=right><a href=https://github.com/Otherwisely/BG2-Romance-Expanded/wiki/Viconia-Romance-Transcript-(Unmodded-SOA)#top>back to top</a></p>
 
 ## LT19
-<b>VICONIA:</b> ROOT <kbd>AUDIO</kbd>
+<b>VICONIA:</b> Tell me... has there ever been anyone special to you? A thief of your heart? <kbd>VICONI76</kbd>
 
-<details><summary><b>REPLY.5</b></summary>
-<blockquote><b>VICONIA:</b> ANSWER.5</details>
+<details><summary><b>If there were I certainly wouldn't tell you, Viconia.</b></summary>
+<blockquote><b>➥ Proceed to POSSIBILITY</b></details>
 <details><summary><b>REPLY1</b></summary>
 <blockquote><b>VICONIA:</b> ANSWER1
 <details><summary><b>REPLY1A</b></summary>
@@ -385,8 +385,8 @@ VICONIA: Name me one surface-dweller who has treated me with ANY civility!
 <blockquote><b>VICONIA:</b> ANSWER1AB <b>[end dialogue]</b></details></details>
 <details><summary><b>REPLY1B</b></summary>
 <blockquote><b>VICONIA:</b> ANSWER1B <b>[end dialogue]</b></details></blockquote></details>
-<details><summary><b>REPLY2</b></summary>
-<blockquote><b>VICONIA:</b> ANSWER2 <b>[end dialogue; romance broken, stays in party]</b></details></blockquote></details>
+<details><summary><b>We don't have time to discuss this now.</b></summary>
+<blockquote><b>VICONIA:</b> What has made you so taciturn... or is this merely a challenge to overcome? I shall figure you out soon enough, and you shall suffer for these petty slights. <b>[end dialogue]</b></details></blockquote></details>
 
 <p align=right><a href=https://github.com/Otherwisely/BG2-Romance-Expanded/wiki/Viconia-Romance-Transcript-(Unmodded-SOA)#top>back to top</a></p>
 
