@@ -883,6 +883,9 @@ VICONIA: Name me one surface-dweller who has treated me with ANY civility!
 <p align=right><a href=https://github.com/Otherwisely/BG2-Romance-Expanded/wiki/Viconia-Romance-Transcript-(Unmodded-SOA)#top>back to top</a></p>
 
 ## LT45
+> [!CAUTION]
+> Option 2 in the initial dialogue choices was bugged in the original BG2; if you are playing the original BG2, only choose option 1. However, the bug was fixed in BG2EE and you may choose whichever option you prefer.
+
 <b>VICONIA:</b> ROOT <kbd>AUDIO</kbd>
 
 <details><summary><b>REPLY1</b></summary>
