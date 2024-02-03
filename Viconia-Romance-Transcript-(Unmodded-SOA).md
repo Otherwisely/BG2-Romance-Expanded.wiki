@@ -373,6 +373,62 @@ VICONIA: Name me one surface-dweller who has treated me with ANY civility!
 <details><summary><b>We don't have time to discuss this now.</b></summary>
 <blockquote><b>VICONIA:</b> What has made you so taciturn... or is this merely a challenge to overcome? I shall figure you out soon enough, and you shall suffer for these petty slights. <b>[end dialogue]</b></details></blockquote></details>
 
+### POSSIBILITY
+<blockquote><b>VICONIA:</b> Let's continue holding your heart and testing its mettle, but with a measure of restraint then
+
+<details><summary><b>I have little interest in restraint... only bold and forthright action matter in times such as these.</b></summary>
+<blockquote><b>VICONIA:</b> There is all manner of mad and chaotic trouble that such unbridled enthusiasm could get us into, <code>CHARNAME</code>.
+<details><summary><b>I would have thought you'd appreciate a little enthusiasm. <i>(or)</i><br>
+⯈ You are steering this conversation into dangerous territory, Viconia... exactly what do you intend? </b></summary>
+<blockquote><b>VICONIA:</b> I'd be curious to see you navigate truly dangerous territory with your impulsiveness, <code>CHARNAME</code>. It would be an enthralling journey, don't you think? <b>[end dialogue]</b></details>
+<details><summary><b>*chuckle* Alright, enough, enough. I lay here defeated by your double entendres. I cannot keep up.</b></summary>
+<blockquote><b>VICONIA:</b> Aw, have I exhausted your endurance so soon? I must test your fortitude in more physical endeavors in future, yes? *chuckle* Let us continue our travels, then. <b>[end dialogue]</b></details>
+<details><summary><b>Enough with the word play for today. Let us move on.</b></summary>
+<blockquote><b>VICONIA:</b> I touched a sensitive spot, have I? I shall remember its location and stroke it fondly in the future. *chuckle* Let us continue our travels, then. <b>[end dialogue]</b></details></details>
+
+
+<details><summary><b>Perfect. I would appreciate seeing some restraint in you, for once.</b></summary>
+<blockquote><b>VICONIA:</b> I'm surprised, <code>CHARNAME</code>. I expected so much more from a dynamic firebrand like yourself. <b>[end dialogue]</b></details>
+<details><summary><b>I said enough with the word play. Let's continue in our travels. <i>(or)</i><br>
+⯈ The mettle of my heart is not for you to test, Viconia. Enough with your head games.</b></summary>
+<blockquote><b>VICONIA:</b> I touched a sensitive spot, have I? I shall remember its location and stroke it fondly in the future. *chuckle* Let us continue our travels, then. <b>[end dialogue]</b></details></blockquote></details>
+
+### FINALE
+### HEARTBREAK
+<b>VICONIA:</b> ROOT <kbd>AUDIO</kbd>
+
+<details><summary><b>REPLY1</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1
+<details><summary><b>REPLY1A</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1A
+<details><summary><b>REPLY1AA</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AA
+<details><summary><b>REPLY1AAA</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AAA
+<details><summary><b>ANSWER1AAAA</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AAAA
+<details><summary><b>REPLY1AAAAA</summary>
+<blockquote><b>VICONIA:</b> ANSWER1AAAAA
+<details><summary><b>REPLY1AAAAAA</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AAAAAA
+<details><summary><b>REPLY1AAAAAAA</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AAAAAAA <b>[end dialogue]</b></details>
+
+<details><summary><b>REPLY1AAAAAB</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AAAAAB <b>[end dialogue]</b></details></details>
+<details><summary><b>REPLY1AAAAB</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AAAAB <b>[end dialogue]</b></details></details></details>
+<details><summary><b>REPLY1AAAB</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AAAB <b>[end dialogue]</b></details></details>
+<details><summary><b>REPLY1AAB</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AAB <b>[end dialogue]</b></details></blockquote></details>
+<details><summary><b>REPLY1AB</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1AB <b>[end dialogue]</b></details></details>
+<details><summary><b>REPLY1B</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER1B <b>[end dialogue]</b></details></blockquote></details>
+<details><summary><b>REPLY2</b></summary>
+<blockquote><b>VICONIA:</b> ANSWER2 <b>[end dialogue; romance broken, stays in party]</b></details></blockquote></details>
+
 <p align=right><a href=https://github.com/Otherwisely/BG2-Romance-Expanded/wiki/Viconia-Romance-Transcript-(Unmodded-SOA)#top>back to top</a></p>
 
 ## LT21
