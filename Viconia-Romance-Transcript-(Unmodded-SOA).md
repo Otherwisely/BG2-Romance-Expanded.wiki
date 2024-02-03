@@ -355,18 +355,18 @@ VICONIA: Name me one surface-dweller who has treated me with ANY civility!
 <b>VICONIA:</b> Tell me... has there ever been anyone special to you? A thief of your heart? <kbd>VICONI76</kbd>
 
 <details><summary><b>If there were I certainly wouldn't tell you, Viconia.</b></summary>
-<blockquote><b>➥ Proceed to POSSIBILITY</b></details>
+<blockquote><b>➥ Proceed to <a href=https://github.com/Otherwisely/BG2-Romance-Expanded/wiki/Viconia-Romance-Transcript-(Unmodded-SOA)#possibility>POSSIBILITY</a></b></details>
 <details><summary><b>I don't know. Not so far there hasn't been. </b></summary>
 <blockquote><b>VICONIA:</b> Never a special one who awaited her hero's return? The idea has value. I myself hope to retire to a home that doesn't change by the day.
 <details><summary><b>I doubt a self-centered drow such as yourself would ever be satisfied with the quiet life.</b></summary>
 <blockquote><b>VICONIA:</b> I see. So such dreams are the sole property of spent poets like you? A drow cannot aspire to the same? I don't know why I bother with you, <CHARNAME>. <b>[end dialogue]</b></details>
 <details><summary><b>I said that there was nobody and I meant it.</b></summary>
-<blockquote><b>➥ Proceed to POSSIBILITY</b></details>
+<blockquote><b>➥ Proceed to <a href=https://github.com/Otherwisely/BG2-Romance-Expanded/wiki/Viconia-Romance-Transcript-(Unmodded-SOA)#possibility>POSSIBILITY</a></b></details>
 <details><summary><b>There may be such a woman... it could be that the answer to your question is playing itself out right now. </b></summary>
 <blockquote><b>VICONIA:</b> You think so? I cannot wait for the final act of this play, then... I am sure it will be worth waiting for.
 <details><summary><b>Oh, it will not disappoint, I'm sure. I've rehearsed the scene in my mind time and time again. <i>(or)</i><br>
 ⯈ When the heart beats true, its song is a delight to hear.</b></summary>
-<blockquote><b>➥ Proceed to FINALE</b></details>
+<blockquote><b>➥ Proceed to <a href=https://github.com/Otherwisely/BG2-Romance-Expanded/wiki/Viconia-Romance-Transcript-(Unmodded-SOA)#finale>FINALE</a></b></details>
 <details><summary><b>Get over yourself, Viconia. Let's just continue on, shall we?</b></summary>
 <blockquote><b>VICONIA:</b> What has made you so taciturn... or is this merely a challenge to overcome? I shall figure you out soon enough, and you shall suffer for these petty slights. <b>[end dialogue]</b></details></details>
 </blockquote></details>
@@ -375,7 +375,6 @@ VICONIA: Name me one surface-dweller who has treated me with ANY civility!
 
 ### POSSIBILITY
 <blockquote><b>VICONIA:</b> Let's continue holding your heart and testing its mettle, but with a measure of restraint then
-
 <details><summary><b>I have little interest in restraint... only bold and forthright action matter in times such as these.</b></summary>
 <blockquote><b>VICONIA:</b> There is all manner of mad and chaotic trouble that such unbridled enthusiasm could get us into, <code>CHARNAME</code>.
 <details><summary><b>I would have thought you'd appreciate a little enthusiasm. <i>(or)</i><br>
@@ -385,8 +384,6 @@ VICONIA: Name me one surface-dweller who has treated me with ANY civility!
 <blockquote><b>VICONIA:</b> Aw, have I exhausted your endurance so soon? I must test your fortitude in more physical endeavors in future, yes? *chuckle* Let us continue our travels, then. <b>[end dialogue]</b></details>
 <details><summary><b>Enough with the word play for today. Let us move on.</b></summary>
 <blockquote><b>VICONIA:</b> I touched a sensitive spot, have I? I shall remember its location and stroke it fondly in the future. *chuckle* Let us continue our travels, then. <b>[end dialogue]</b></details></details>
-
-
 <details><summary><b>Perfect. I would appreciate seeing some restraint in you, for once.</b></summary>
 <blockquote><b>VICONIA:</b> I'm surprised, <code>CHARNAME</code>. I expected so much more from a dynamic firebrand like yourself. <b>[end dialogue]</b></details>
 <details><summary><b>I said enough with the word play. Let's continue in our travels. <i>(or)</i><br>
@@ -394,6 +391,16 @@ VICONIA: Name me one surface-dweller who has treated me with ANY civility!
 <blockquote><b>VICONIA:</b> I touched a sensitive spot, have I? I shall remember its location and stroke it fondly in the future. *chuckle* Let us continue our travels, then. <b>[end dialogue]</b></details></blockquote></details>
 
 ### FINALE
+<blockquote><b>VICONIA:</b> Your heart is heavy with lust and burning desire, and beats proudly and strongly... but shall it be mine or is it another's?
+<details><summary><b>It is yours, certainly, Viconia. But do be gentle with it.</b></summary>
+<blockquote><b>➥ Proceed to <a href=https://github.com/Otherwisely/BG2-Romance-Expanded/wiki/Viconia-Romance-Transcript-(Unmodded-SOA)#heartbreak>HEARTBREAK</a></b></details>
+<details><summary><b>And what would you say if I told you my heart belonged to someone else?</b></summary>
+<blockquote><b>VICONIA:</b> I would say you are a liar, but if true I would challenge the female you name. We drow are a selfish proprietary lot, but that is a discussion for another time. <b>[end dialogue]</b></details>
+<details><summary><b>*chuckle* Alright, my heart is not your plaything just yet, so let's move on, shall we?</b></summary>
+<blockquote><b>➥ Proceed to <a href=https://github.com/Otherwisely/BG2-Romance-Expanded/wiki/Viconia-Romance-Transcript-(Unmodded-SOA)#heartbreak>HEARTBREAK</a></b></details>
+<details><summary><b>I've no interest in discussing my heart. Let's move on.</b></summary>
+<blockquote><b>VICONIA:</b> What has made you so taciturn... or is this merely a challenge to overcome? I shall figure you out soon enough, and you shall suffer for these petty slights. <b>[end dialogue]</b></details></blockquote>
+
 ### HEARTBREAK
 <b>VICONIA:</b> ROOT <kbd>AUDIO</kbd>
 
