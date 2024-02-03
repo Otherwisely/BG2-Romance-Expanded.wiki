@@ -356,35 +356,20 @@ VICONIA: Name me one surface-dweller who has treated me with ANY civility!
 
 <details><summary><b>If there were I certainly wouldn't tell you, Viconia.</b></summary>
 <blockquote><b>➥ Proceed to POSSIBILITY</b></details>
-<details><summary><b>REPLY1</b></summary>
-<blockquote><b>VICONIA:</b> ANSWER1
-<details><summary><b>REPLY1A</b></summary>
-<blockquote><b>VICONIA:</b> ANSWER1A
-<details><summary><b>REPLY1AA</b></summary>
-<blockquote><b>VICONIA:</b> ANSWER1AA
-<details><summary><b>REPLY1AAA</b></summary>
-<blockquote><b>VICONIA:</b> ANSWER1AAA
-<details><summary><b>ANSWER1AAAA</b></summary>
-<blockquote><b>VICONIA:</b> ANSWER1AAAA
-<details><summary><b>REPLY1AAAAA</summary>
-<blockquote><b>VICONIA:</b> ANSWER1AAAAA
-<details><summary><b>REPLY1AAAAAA</b></summary>
-<blockquote><b>VICONIA:</b> ANSWER1AAAAAA
-<details><summary><b>REPLY1AAAAAAA</b></summary>
-<blockquote><b>VICONIA:</b> ANSWER1AAAAAAA <b>[end dialogue]</b></details>
-
-<details><summary><b>REPLY1AAAAAB</b></summary>
-<blockquote><b>VICONIA:</b> ANSWER1AAAAAB <b>[end dialogue]</b></details></details>
-<details><summary><b>REPLY1AAAAB</b></summary>
-<blockquote><b>VICONIA:</b> ANSWER1AAAAB <b>[end dialogue]</b></details></details></details>
-<details><summary><b>REPLY1AAAB</b></summary>
-<blockquote><b>VICONIA:</b> ANSWER1AAAB <b>[end dialogue]</b></details></details>
-<details><summary><b>REPLY1AAB</b></summary>
-<blockquote><b>VICONIA:</b> ANSWER1AAB <b>[end dialogue]</b></details></blockquote></details>
-<details><summary><b>REPLY1AB</b></summary>
-<blockquote><b>VICONIA:</b> ANSWER1AB <b>[end dialogue]</b></details></details>
-<details><summary><b>REPLY1B</b></summary>
-<blockquote><b>VICONIA:</b> ANSWER1B <b>[end dialogue]</b></details></blockquote></details>
+<details><summary><b>I don't know. Not so far there hasn't been. </b></summary>
+<blockquote><b>VICONIA:</b> Never a special one who awaited her hero's return? The idea has value. I myself hope to retire to a home that doesn't change by the day.
+<details><summary><b>I doubt a self-centered drow such as yourself would ever be satisfied with the quiet life.</b></summary>
+<blockquote><b>VICONIA:</b> I see. So such dreams are the sole property of spent poets like you? A drow cannot aspire to the same? I don't know why I bother with you, <CHARNAME>. <b>[end dialogue]</b></details>
+<details><summary><b>I said that there was nobody and I meant it.</b></summary>
+<blockquote><b>➥ Proceed to POSSIBILITY</b></details>
+<details><summary><b>There may be such a woman... it could be that the answer to your question is playing itself out right now. </b></summary>
+<blockquote><b>VICONIA:</b> You think so? I cannot wait for the final act of this play, then... I am sure it will be worth waiting for.
+<details><summary><b>Oh, it will not disappoint, I'm sure. I've rehearsed the scene in my mind time and time again. <i>(or)</i><br>
+⯈ When the heart beats true, its song is a delight to hear.</b></summary>
+<blockquote><b>➥ Proceed to FINALE</b></details>
+<details><summary><b>Get over yourself, Viconia. Let's just continue on, shall we?</b></summary>
+<blockquote><b>VICONIA:</b> What has made you so taciturn... or is this merely a challenge to overcome? I shall figure you out soon enough, and you shall suffer for these petty slights. <b>[end dialogue]</b></details></details>
+</blockquote></details>
 <details><summary><b>We don't have time to discuss this now.</b></summary>
 <blockquote><b>VICONIA:</b> What has made you so taciturn... or is this merely a challenge to overcome? I shall figure you out soon enough, and you shall suffer for these petty slights. <b>[end dialogue]</b></details></blockquote></details>
 
