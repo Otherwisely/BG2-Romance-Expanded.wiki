@@ -5,7 +5,9 @@ This mod is a careful rewrite of Viconia’s romance in Shadows of Amn*, allowin
 
 _*F/F romance for Throne of Bhaal coming soon!_
 
-<p align=center> <a href=https://github.com/Otherwisely/BG2-Romance-Expanded/wiki/Viconia-Romance-Transcript-(Unmodded-SOA)>Unmodded Romance Transcript</a> • [[Modded Romance Transcript]] • [[Comprehensive List of Changes]]
+<p align=center> <a href=https://github.com/Otherwisely/BG2-Romance-Expanded/wiki/Viconia-Romance-Transcript-(Unmodded-SOA)>Unmodded Romance Transcript</a> • [[Modded Romance Transcript]]
+
+
 
 ## Additional Features
 * F/F Romance that does not require sexual acts, making it ace-friendly.
@@ -21,6 +23,8 @@ _*F/F romance for Throne of Bhaal coming soon!_
   * LT59: When discussing the future, the player can now bring up their stronghold (if any) and Viconia will react accordingly.
   * Romance support for all races (with a few special changes for a half-elf).
 * A few minor grammar, spelling, and miscellaneous corrections.
+
+_Note:_ While playing the mod, you may encounter audio lines that refer to CHARNAME as male even if playing as a female character. Although not ideal, this was intentionally left as-is. Viconia does not have enough audio lines using words such as she/her, woman, etc to be able to edit the lines accordingly. Due to the ethical issues regarding AI, it was decided not to use a voice cloner replace these lines.
 
 ## FAQ
 **Q: Why write a bisexual romance for Viconia?**
@@ -42,5 +46,3 @@ _* Participation in bondage is optional_
 # Credits
 **Otherwisely** — writing and coding
 <br>**Kiiratam** — beta reading, feedback/suggestions, support; special thanks for suggestions regarding the expansions of Viconia's LT7, LT13, LT55, and LT59.
-
-**Programs used in creation:** WeiDu, Near Infinity, IESDP, Notepad++, [Larenil’s drow dictionary](https://tuelean.redbrick.dcu.ie/Junk/Drow-Dictionary.pdf)
