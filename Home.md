@@ -1,15 +1,15 @@
-Welcome to the BG2-Romance-Expanded wiki! For details regarding specific components of the mod, please see the sidebar.
+Welcome to the BG2-Romance-Expanded wiki! For specifics regarding each component, please see the links below.
+
+<p align=center> [[Aerie]] • [[Hexxat]] • [[Jaheira]] • [[Phaere]] • [[Viconia]]</p>
 
 # Roadmap
 * Complete Viconia's TOB romance
 * Jaheira romance
 * Aerie romance
-* Hexxat romance*
-* SOD content
 
-_* The expansion to Hexxat's romance will <ins>not</ins> include a romance for male CHARNAMEs._
+Future versions of the mod may include EE NPCs and/or SOD romances.
 
-## Crossmod Support - Viconia
+## Pending Crossmod Support - Viconia
 * Unfinished Business
 * Pai'Na
 * NPC Flirt Pack
