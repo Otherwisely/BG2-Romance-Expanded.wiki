@@ -1,6 +1,6 @@
 Welcome to the BG2-Romance-Expanded wiki! For specifics regarding each component, please see the links below.
 
-<p align=center> [[Aerie]] • [[Hexxat]] • [[Jaheira]] • [[Phaere]] • [[Viconia]]</p>
+<p align=center> [[Aerie]] • [[Jaheira]] • [[Phaere]] • [[Viconia]]</p>
 
 <b>Similar mods:</b> [Dorn Romance Expansion for BG2EE](https://github.com/trinit2/Bg2Dorn) by trinit2 • [Neera Expansion for BG1EE](http://www.shsforums.net/files/file/1022-neera-expansion/) by Kaeloree
 
