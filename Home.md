@@ -9,7 +9,7 @@ Welcome to the BG2-Romance-Expanded wiki! For specifics regarding each component
 * Jaheira romance
 * Aerie romance
 
-Future versions of the mod may include EE NPCs and/or SOD romances.
+At the moment there are no plans to expand Anomen's romance. Due to a personal dislike of the character, I feel I would not be able to suitably flesh it out. Future versions of the mod may include EE NPCs and/or SOD romances.
 
 ## Pending Crossmod Support - Viconia
 * Unfinished Business
